@@ -1,0 +1,35 @@
+<dialog id="site-drawer" class="drawer" data-drawer aria-label="{{site.a11y.menuTitle}}">
+  <div class="drawer-panel">
+    <div class="drawer-top">
+      <span class="brand">
+        <span class="brand-mark">{{{site.brand.logoMark}}}</span>
+        <span class="brand-copy">
+          <span class="brand-name">{{site.brand.name}}</span>
+          <span class="brand-tagline">{{site.brand.tagline}}</span>
+        </span>
+      </span>
+      <button class="icon-button" type="button" data-drawer-close aria-label="{{site.a11y.closeMenu}}">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="{{site.a11y.primaryNav}}">
+      {{#each nav}}
+      <a class="drawer-link{{#if active}} is-active{{/if}}" href="{{href}}" data-drawer-link{{#if active}} aria-current="page"{{/if}}>
+        <span>{{label}}</span>
+        <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg>
+      </a>
+      {{/each}}
+    </nav>
+
+    <div class="drawer-bottom">
+      <a class="lang-link" href="{{language.url}}" hreflang="{{language.other}}" lang="{{language.other}}" aria-label="{{site.a11y.languageSwitch}}">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c2.4 2.5 3.7 5.6 3.7 9S14.4 18.5 12 21c-2.4-2.5-3.7-5.6-3.7-9S9.6 5.5 12 3Z"/></svg>
+        <span>{{language.otherName}}</span>
+      </a>
+      <a class="drawer-contact" href="{{site.contacts.phoneUrl}}">{{site.contacts.phoneDisplay}}</a>
+      <a class="drawer-contact" href="{{site.contacts.emailUrl}}">{{site.contacts.email}}</a>
+      <a class="btn btn-primary" href="{{site.header.ctaHref}}" data-drawer-link>{{site.header.cta.label}}</a>
+    </div>
+  </div>
+</dialog>

@@ -1,0 +1,49 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand">
+          <span class="brand-mark">{{{site.brand.logoMark}}}</span>
+          <span class="brand-copy">
+            <span class="brand-name">{{site.brand.name}}</span>
+            <span class="brand-tagline">{{site.brand.tagline}}</span>
+          </span>
+        </span>
+        <p class="footer-blurb">{{site.footer.blurb}}</p>
+        <ul class="social-list" aria-label="{{site.brand.name}}">
+          {{#each site.social}}
+          <li>
+            <a href="{{url}}" target="_blank" rel="noopener" aria-label="{{label}}">
+              {{{iconSvg}}}
+            </a>
+          </li>
+          {{/each}}
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="{{site.a11y.footerNav}}">
+        <h2 class="footer-title">{{site.a11y.footerExplore}}</h2>
+        <ul class="footer-links">
+          {{#each nav}}
+          <li><a href="{{href}}">{{label}}</a></li>
+          {{/each}}
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h2 class="footer-title">{{site.a11y.footerContact}}</h2>
+        <ul class="footer-contact">
+          <li><a href="{{site.contacts.phoneUrl}}">{{site.contacts.phoneDisplay}}</a></li>
+          <li><a href="{{site.contacts.emailUrl}}">{{site.contacts.email}}</a></li>
+          <li>{{site.contacts.address}}</li>
+          <li>{{site.contacts.hours}}</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>{{site.footer.copyright}}</p>
+      <a href="{{site.footer.creditUrl}}" target="_blank" rel="noopener">{{site.footer.creditLabel}}</a>
+    </div>
+  </div>
+</footer>

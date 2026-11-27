@@ -1,0 +1,664 @@
+{
+  "key": "home",
+  "path": "/",
+  "template": "home",
+  "order": 1,
+  "ar": {
+    "title": "نواة — استوديو للتصميم والتطوير الرقمي",
+    "description": "نواة استوديو مستقل يصمم هويات ومواقع وتجارب رقمية هادئة ودقيقة للعلامات الطموحة في السعودية والخليج.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "نواة",
+      "alternateName": "Nawa",
+      "description": "استوديو مستقل للتصميم والتطوير الرقمي في الرياض.",
+      "email": "info@example.com",
+      "telephone": "+966500000000",
+      "priceRange": "Project based",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "الرياض",
+        "addressCountry": "SA"
+      },
+      "areaServed": [
+        "SA",
+        "GCC"
+      ],
+      "knowsAbout": [
+        "هوية العلامة",
+        "تصميم التجربة",
+        "تطوير المواقع"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/",
+        "https://dribbble.com/",
+        "https://www.linkedin.com/"
+      ]
+    },
+    "hero": {
+      "eyebrow": "استوديو مستقل · الرياض",
+      "titleBefore": "نصمم حضورًا رقميًا",
+      "titleAccent": "يليق بما تبنيه.",
+      "lead": "من الفكرة الأولى إلى الإطلاق، نعمل مع العلامات الطموحة على بناء هوية واضحة وموقع سريع وتجربة تترك أثرًا.",
+      "primary": {
+        "label": "لنبدأ مشروعك",
+        "href": "#contact"
+      },
+      "secondary": {
+        "label": "احجز مكالمة تعريفية",
+        "dialog": "call-sheet"
+      },
+      "image": {
+        "src": "/visuals/hero.svg",
+        "alt": "تكوين تجريدي بأقواس وخطوط رفيعة بألوان هوية نواة",
+        "width": 880,
+        "height": 960
+      },
+      "badge": "متاح لمشاريع الربع الأول",
+      "stats": [
+        {
+          "value": "12",
+          "label": "عامًا من الخبرة"
+        },
+        {
+          "value": "48",
+          "label": "مشروعًا أُطلق"
+        },
+        {
+          "value": "9",
+          "label": "قطاعات مختلفة"
+        }
+      ],
+      "disciplines": [
+        "استراتيجية",
+        "هوية",
+        "تجربة",
+        "تطوير",
+        "محتوى"
+      ]
+    },
+    "services": {
+      "eyebrow": "ما نقدمه",
+      "title": "ثلاثة مسارات، ونتيجة واحدة: وضوح.",
+      "lead": "لا نضيف طبقات لا تحتاجها. نبني ما يخدم الفكرة، ونصقل التفاصيل حتى تصبح التجربة بديهية.",
+      "items": [
+        {
+          "number": "01",
+          "title": "استراتيجية العلامة",
+          "body": "نبدأ بالأسئلة الصحيحة: لمن نتحدث؟ وبمَ نختلف؟ ثم نحدد الصوت والوعد والموقع، ونحوّلها إلى نظام علامة قابل للنمو.",
+          "tags": "تموضع · صوت · هوية لفظية"
+        },
+        {
+          "number": "02",
+          "title": "تصميم التجربة",
+          "body": "نبني بنية الصفحات ومسار الزائر، ونصمم واجهات هادئة تقود إلى القرار من دون ضجيج.",
+          "tags": "بحث · مسارات · واجهات"
+        },
+        {
+          "number": "03",
+          "title": "تطوير المواقع",
+          "body": "كود نظيف وسريع، ونظام محتوى سهل التحرير، وتفاصيل تقنية لا يلاحظها الزائر إلا من خلال سلاسة الاستخدام.",
+          "tags": "أداء · إتاحة · تحرير"
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "مختارات",
+      "title": "أعمال صغيرة في حجمها، كبيرة في أثرها.",
+      "lead": "نماذج من مشاريعنا الأخيرة في الضيافة والتعليم والعطور والعقار.",
+      "filterLabel": "تصفية الأعمال حسب المجال",
+      "searchLabel": "ابحث في الأعمال",
+      "searchPlaceholder": "اسم المشروع أو المجال",
+      "statusTemplate": "الأعمال المعروضة: {n}",
+      "empty": "لا توجد أعمال تطابق هذا الاختيار.",
+      "openLabel": "عرض صورة مشروع",
+      "filters": [
+        {
+          "value": "all",
+          "label": "الكل"
+        },
+        {
+          "value": "identity",
+          "label": "هوية"
+        },
+        {
+          "value": "digital",
+          "label": "رقمي"
+        },
+        {
+          "value": "spaces",
+          "label": "مساحات"
+        }
+      ],
+      "items": [
+        {
+          "id": "rumman",
+          "title": "بيت الرمان",
+          "category": "هوية وضيافة",
+          "summary": "هوية دافئة لمطعم يحتفل بالموسم والمائدة المشتركة.",
+          "year": "2025",
+          "tags": [
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-rumman.svg",
+            "alt": "تكوين مستوحى من أقواس وأطباق بيت الرمان",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "masar",
+          "title": "مسار",
+          "category": "منصة تعليمية",
+          "summary": "تجربة تعلّم هادئة تربط المتعلم بالمسار المناسب في ثلاث خطوات.",
+          "year": "2026",
+          "tags": [
+            "digital",
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-masar.svg",
+            "alt": "شبكة من النقاط والخطوط تمثل مسارات تعلّم متعددة",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "nuha",
+          "title": "نُهى",
+          "category": "عطور",
+          "summary": "نظام بصري أنيق لدار عطور تجمع بين الحداثة والذاكرة.",
+          "year": "2024",
+          "tags": [
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-nuha.svg",
+            "alt": "زجاجة عطر مجردة بخطوط ذهبية على خلفية داكنة",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "ufuq",
+          "title": "أفق",
+          "category": "عقار",
+          "summary": "موقع يعرض المشاريع السكنية بلغة معمارية واضحة وسريعة.",
+          "year": "2025",
+          "tags": [
+            "digital",
+            "spaces"
+          ],
+          "image": {
+            "src": "/visuals/work-ufuq.svg",
+            "alt": "خطوط معمارية لمبانٍ سكنية على خلفية رملية",
+            "width": 1200,
+            "height": 900
+          }
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "قالوا عن العمل",
+      "title": "العلاقة جزء من التصميم.",
+      "prevLabel": "الشهادة السابقة",
+      "nextLabel": "الشهادة التالية",
+      "gotoLabel": "اذهب إلى الشهادة",
+      "items": [
+        {
+          "quote": "أخذونا من فكرة مرتبكة إلى علامة نعرف كيف نتحدث عنها. الفرق لم يكن في الشكل فقط، بل في وضوح القرار.",
+          "name": "لمى الفهد",
+          "role": "مؤسسة، بيت الرمان",
+          "initials": "ل"
+        },
+        {
+          "quote": "كان التعامل هادئًا ومنظمًا. وصلت كل مرحلة في وقتها، والنتيجة أسرع مما توقعنا.",
+          "name": "سامي الحربي",
+          "role": "مدير التطوير، أفق",
+          "initials": "س"
+        },
+        {
+          "quote": "لأول مرة نرى موقعنا يعبّر عن مستوى العمل داخل الاستوديو. التفاصيل الصغيرة هي ما يصنع الفرق.",
+          "name": "ريم القحطاني",
+          "role": "شريكة، نُهى",
+          "initials": "ر"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "طريقة العمل",
+      "title": "ثلاث مراحل واضحة، بلا مفاجآت.",
+      "lead": "نعمل في دورات قصيرة، ونشارك ما نصنعه قبل أن يصبح نهائيًا. القرار يبقى لك، والتفاصيل مسؤوليتنا.",
+      "tabsLabel": "مراحل العمل",
+      "tabs": [
+        {
+          "number": "01",
+          "id": "discover",
+          "label": "الاستكشاف",
+          "title": "نفهم قبل أن نصمم.",
+          "body": "جلسة عمل واحدة تكفي للبدء: نراجع الأهداف والجمهور والمنافسين، ونحدد ما يجب أن تنجزه التجربة.",
+          "points": [
+            "ورشة اتجاه",
+            "مراجعة المحتوى",
+            "تحديد مؤشرات النجاح"
+          ]
+        },
+        {
+          "number": "02",
+          "id": "make",
+          "label": "التصميم والتطوير",
+          "title": "من الفكرة إلى نظام.",
+          "body": "نحوّل الاتجاه إلى واجهات ونظام علامة، ثم نبنيه بكود خفيف ومكوّنات قابلة لإعادة الاستخدام.",
+          "points": [
+            "نماذج تفاعلية",
+            "نظام تصميم",
+            "بناء واختبار"
+          ]
+        },
+        {
+          "number": "03",
+          "id": "launch",
+          "label": "الإطلاق",
+          "title": "نقيس، ثم نحسّن.",
+          "body": "نراجع الأداء والإتاحة قبل النشر، ونضع خطة تحسين أول شهر بعد الإطلاق.",
+          "points": [
+            "اختبارات الأجهزة",
+            "تحسين السرعة",
+            "تسليم وتدريب"
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "لنتحدث",
+      "title": "لديك مشروع في ذهنك؟",
+      "lead": "أخبرنا بالحد الأدنى. نرد خلال يوم عمل واحد بأسئلة أوضح وخطوة تالية.",
+      "form": {
+        "waIntro": "طلب جديد من موقع نواة",
+        "labels": {
+          "name": "الاسم",
+          "email": "البريد الإلكتروني",
+          "phone": "الجوال (اختياري)",
+          "message": "عن المشروع",
+          "consent": "أوافق على استخدام بياناتي للتواصل بشأن هذا الطلب فقط."
+        },
+        "placeholders": {
+          "name": "اسمك الكريم",
+          "email": "name@example.com",
+          "phone": "+966 50 000 0000",
+          "message": "ما الذي تبنيه؟ وما الخطوة التي تحتاجها الآن؟"
+        },
+        "submit": "أرسل الطلب عبر واتساب",
+        "note": "سيُفتح واتساب برسالة جاهزة. لا يُرسل بريد إلكتروني من هذا الموقع.",
+        "requiredNote": "الحقول المعلّمة بـ * مطلوبة.",
+        "errors": {
+          "required": "هذا الحقل مطلوب.",
+          "email": "تحقق من صيغة البريد الإلكتروني.",
+          "minlength": "أضف تفاصيل أكثر قليلًا.",
+          "consent": "يلزم تأكيد الموافقة للمتابعة.",
+          "send": "تعذر إرسال الطلب الآن. حاول مرة أخرى.",
+          "summary": "يرجى تصحيح الحقول المعلّمة."
+        },
+        "successTitle": "وصلنا طلبك.",
+        "successBody": "شكرًا لك. إن لم تُفتح نافذة واتساب، استخدم الرابط أدناه لإكمال المحادثة.",
+        "whatsappFallback": "فتح واتساب"
+      },
+      "direct": {
+        "title": "أو تواصل مباشرة",
+        "note": "نجيب على الرسائل من الأحد إلى الخميس. للطلبات المستعجلة، واتساب أسرع.",
+        "mapLabel": "افتح الموقع في خرائط جوجل"
+      }
+    },
+    "sheet": {
+      "title": "مكالمة تعريفية، ٢٠ دقيقة.",
+      "lead": "نستمع إلى فكرتك، ونقرأ معًا ما إذا كان بإمكاننا المساعدة. بلا التزام.",
+      "note": "المواعيد من الأحد إلى الخميس، ٩ صباحًا – ٦ مساءً.",
+      "close": "إغلاق",
+      "options": [
+        {
+          "label": "واتساب",
+          "hint": "أسرع طريقة للبدء"
+        },
+        {
+          "label": "هاتف",
+          "hint": "خلال ساعات العمل"
+        },
+        {
+          "label": "بريد إلكتروني",
+          "hint": "للتفاصيل والملفات"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Nawa — A design and build studio",
+    "description": "Nawa is an independent studio designing calm, precise identities, websites and digital experiences for ambitious brands in Saudi Arabia and the Gulf.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Nawa",
+      "alternateName": "نواة",
+      "description": "An independent design and build studio based in Riyadh.",
+      "email": "info@example.com",
+      "telephone": "+966500000000",
+      "priceRange": "Project based",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riyadh",
+        "addressCountry": "SA"
+      },
+      "areaServed": [
+        "SA",
+        "GCC"
+      ],
+      "knowsAbout": [
+        "Brand strategy",
+        "Experience design",
+        "Website development"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/",
+        "https://dribbble.com/",
+        "https://www.linkedin.com/"
+      ]
+    },
+    "hero": {
+      "eyebrow": "Independent studio · Riyadh",
+      "titleBefore": "A digital presence",
+      "titleAccent": "worthy of what you build.",
+      "lead": "From the first idea to launch, we help ambitious brands shape a clear identity, a fast website and an experience that stays with people.",
+      "primary": {
+        "label": "Start a project",
+        "href": "#contact"
+      },
+      "secondary": {
+        "label": "Book an intro call",
+        "dialog": "call-sheet"
+      },
+      "image": {
+        "src": "/visuals/hero.svg",
+        "alt": "An abstract composition of arches and fine lines in the Nawa brand palette",
+        "width": 880,
+        "height": 960
+      },
+      "badge": "Open for first-quarter projects",
+      "stats": [
+        {
+          "value": "12",
+          "label": "years of practice"
+        },
+        {
+          "value": "48",
+          "label": "projects launched"
+        },
+        {
+          "value": "9",
+          "label": "different sectors"
+        }
+      ],
+      "disciplines": [
+        "Strategy",
+        "Identity",
+        "Experience",
+        "Development",
+        "Content"
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Three paths, one outcome: clarity.",
+      "lead": "We don't add layers you don't need. We build what serves the idea, then refine the details until the experience feels obvious.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Brand strategy",
+          "body": "We start with the right questions: who are we speaking to, and how are we different? Then we define the voice, the promise and the position as a brand system that can grow.",
+          "tags": "Positioning · Voice · Verbal identity"
+        },
+        {
+          "number": "02",
+          "title": "Experience design",
+          "body": "We shape the page structure and the visitor's path, then design calm interfaces that lead to a decision without noise.",
+          "tags": "Research · Journeys · Interfaces"
+        },
+        {
+          "number": "03",
+          "title": "Website development",
+          "body": "Clean, fast code, a content system your team can edit, and technical details the visitor only notices through how smooth everything feels.",
+          "tags": "Performance · Accessibility · Editing"
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Small in size, large in effect.",
+      "lead": "A few recent projects across hospitality, education, fragrance and property.",
+      "filterLabel": "Filter work by discipline",
+      "searchLabel": "Search work",
+      "searchPlaceholder": "Project or discipline",
+      "statusTemplate": "Projects shown: {n}",
+      "empty": "No work matches this selection.",
+      "openLabel": "View project image",
+      "filters": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "identity",
+          "label": "Identity"
+        },
+        {
+          "value": "digital",
+          "label": "Digital"
+        },
+        {
+          "value": "spaces",
+          "label": "Spaces"
+        }
+      ],
+      "items": [
+        {
+          "id": "rumman",
+          "title": "Bayt Al Rumman",
+          "category": "Identity & hospitality",
+          "summary": "A warm identity for a restaurant that celebrates the season and the shared table.",
+          "year": "2025",
+          "tags": [
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-rumman.svg",
+            "alt": "A composition inspired by the arches and plates of Bayt Al Rumman",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "masar",
+          "title": "Masar",
+          "category": "Learning platform",
+          "summary": "A calm learning experience that connects each learner to the right path in three steps.",
+          "year": "2026",
+          "tags": [
+            "digital",
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-masar.svg",
+            "alt": "A network of dots and lines representing multiple learning paths",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "nuha",
+          "title": "Nuha",
+          "category": "Fragrance",
+          "summary": "A refined visual system for a fragrance house that holds modernity and memory together.",
+          "year": "2024",
+          "tags": [
+            "identity"
+          ],
+          "image": {
+            "src": "/visuals/work-nuha.svg",
+            "alt": "An abstract perfume bottle drawn in gold lines on a dark ground",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        {
+          "id": "ufuq",
+          "title": "Ufuq",
+          "category": "Property",
+          "summary": "A website that presents residential projects in a clear, quick architectural language.",
+          "year": "2025",
+          "tags": [
+            "digital",
+            "spaces"
+          ],
+          "image": {
+            "src": "/visuals/work-ufuq.svg",
+            "alt": "Architectural lines of residential buildings on a sand-coloured ground",
+            "width": 1200,
+            "height": 900
+          }
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "In their words",
+      "title": "The relationship is part of the design.",
+      "prevLabel": "Previous testimonial",
+      "nextLabel": "Next testimonial",
+      "gotoLabel": "Go to testimonial",
+      "items": [
+        {
+          "quote": "They took us from a muddled idea to a brand we know how to talk about. The difference wasn't only visual; it was the clarity of the decisions.",
+          "name": "Lama Al Fahad",
+          "role": "Founder, Bayt Al Rumman",
+          "initials": "L"
+        },
+        {
+          "quote": "The process was calm and organised. Every stage arrived on time, and the result was faster than we expected.",
+          "name": "Sami Al Harbi",
+          "role": "Development Director, Ufuq",
+          "initials": "S"
+        },
+        {
+          "quote": "For the first time, our website reflects the standard of the work inside the studio. The small details make the difference.",
+          "name": "Reem Al Qahtani",
+          "role": "Partner, Nuha",
+          "initials": "R"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Three clear stages, no surprises.",
+      "lead": "We work in short cycles and share what we make before it becomes final. The decision stays with you; the details are our responsibility.",
+      "tabsLabel": "Stages of work",
+      "tabs": [
+        {
+          "number": "01",
+          "id": "discover",
+          "label": "Discovery",
+          "title": "We understand before we design.",
+          "body": "One working session is enough to begin: we review the goals, the audience and the competition, then define what the experience has to achieve.",
+          "points": [
+            "Direction workshop",
+            "Content review",
+            "Success measures"
+          ]
+        },
+        {
+          "number": "02",
+          "id": "make",
+          "label": "Design & build",
+          "title": "From idea to system.",
+          "body": "We turn the direction into interfaces and a brand system, then build it with light code and reusable components.",
+          "points": [
+            "Interactive prototypes",
+            "Design system",
+            "Build and test"
+          ]
+        },
+        {
+          "number": "03",
+          "id": "launch",
+          "label": "Launch",
+          "title": "Measure, then improve.",
+          "body": "We review performance and accessibility before publishing, then set a plan for the first month after launch.",
+          "points": [
+            "Device testing",
+            "Speed tuning",
+            "Handover and training"
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Let's talk",
+      "title": "Have a project in mind?",
+      "lead": "Tell us the minimum. We reply within one working day with sharper questions and a next step.",
+      "form": {
+        "waIntro": "New enquiry from the Nawa website",
+        "labels": {
+          "name": "Name",
+          "email": "Email",
+          "phone": "Mobile (optional)",
+          "message": "About the project",
+          "consent": "I agree to my details being used to respond to this enquiry only."
+        },
+        "placeholders": {
+          "name": "Your name",
+          "email": "name@example.com",
+          "phone": "+966 50 000 0000",
+          "message": "What are you building, and what do you need next?"
+        },
+        "submit": "Send via WhatsApp",
+        "note": "WhatsApp will open with a prepared message. This site does not send email.",
+        "requiredNote": "Fields marked * are required.",
+        "errors": {
+          "required": "This field is required.",
+          "email": "Check the email address.",
+          "minlength": "Please add a little more detail.",
+          "consent": "Please confirm your consent to continue.",
+          "send": "The request could not be sent. Please try again.",
+          "summary": "Please correct the highlighted fields."
+        },
+        "successTitle": "Your request is on its way.",
+        "successBody": "Thank you. If WhatsApp did not open, use the link below to finish the conversation.",
+        "whatsappFallback": "Open WhatsApp"
+      },
+      "direct": {
+        "title": "Or reach us directly",
+        "note": "We answer messages Sunday to Thursday. For urgent enquiries, WhatsApp is fastest.",
+        "mapLabel": "Open the location in Google Maps"
+      }
+    },
+    "sheet": {
+      "title": "An intro call, 20 minutes.",
+      "lead": "We listen to the idea and read together whether we can help. No obligation.",
+      "note": "Times are Sunday to Thursday, 9 am – 6 pm.",
+      "close": "Close",
+      "options": [
+        {
+          "label": "WhatsApp",
+          "hint": "The fastest way to start"
+        },
+        {
+          "label": "Phone",
+          "hint": "During working hours"
+        },
+        {
+          "label": "Email",
+          "hint": "For details and files"
+        }
+      ]
+    }
+  }
+}

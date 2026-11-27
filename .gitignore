@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Static output created by scripts/build-pages.mjs
+/ar/
+/en/
+/index.html
+public/sitemap.xml
+public/robots.txt
+
+# Local environment and tooling artefacts
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.artifacts/
+*.log
+.vite/

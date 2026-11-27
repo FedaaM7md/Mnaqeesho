@@ -1,0 +1,18 @@
+{
+  "name": "static-site-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bilingual static multi-page starter with Vite, Tailwind CSS and a small in-house template pipeline.",
+  "scripts": {
+    "dev": "node scripts/build-pages.mjs && vite",
+    "build": "node scripts/build-pages.mjs && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/build-pages.mjs && node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.0"
+  }
+}

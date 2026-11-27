@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+{{> head}}
+</head>
+<body class="site-body{{#if bodyClass}} {{bodyClass}}{{/if}}" data-page-key="{{page.key}}" data-cart-key="{{site.cartKey}}" data-cart-added="{{site.cart.added}}" data-cart-removed="{{site.cart.removed}}">
+  <a class="skip-link" href="#main">{{site.a11y.skip}}</a>
+  {{> header}}
+  <main id="main" tabindex="-1">
+{{{body}}}
+  </main>
+  {{> footer}}
+  {{> whatsapp}}
+  {{> lightbox}}
+  <div class="toast-region" data-toast-region role="status" aria-live="polite" aria-atomic="false"></div>
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
