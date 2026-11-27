@@ -60,7 +60,7 @@
         },
         {
           "id": "meat-pine",
-          "name": { "ar": "منقوشة لحمة بالصنوبر", "en": "Minced Meat & Pine Nuts" },
+          "name": { "ar": "منقوشة لحم بالصنوبر", "en": "Minced Meat & Pine Nuts" },
           "desc": {
             "ar": "لحم بقري مفروم مع بصل وصنوبر محمّص وبهارات مناقيشو الخاصة.",
             "en": "Minced beef with onion, toasted pine nuts and the house spice blend."
@@ -183,7 +183,7 @@
         },
         {
           "id": "fatayer-meat",
-          "name": { "ar": "فطائر لحمة", "en": "Meat Fatayer" },
+          "name": { "ar": "فطائر لحم", "en": "Meat Fatayer" },
           "desc": {
             "ar": "لحم مفروم مع بصل وصنوبر وعصير ليمون خفيف.",
             "en": "Minced meat with onion, pine nuts and a little lemon juice."
@@ -210,9 +210,9 @@
         },
         {
           "id": "fatayer-potato",
-          "name": { "ar": "فطائر بطاطا", "en": "Potato Fatayer" },
+          "name": { "ar": "فطائر بطاطس", "en": "Potato Fatayer" },
           "desc": {
-            "ar": "بطاطا مهروسة مع بصل وفلفل أسود، مريحة وخفيفة.",
+            "ar": "بطاطس مهروسة مع بصل وفلفل أسود، مريحة وخفيفة.",
             "en": "Mashed potato with onion and black pepper, soft and light."
           },
           "sizes": [
@@ -277,7 +277,7 @@
         },
         {
           "id": "saj-meat",
-          "name": { "ar": "صاج لحمة", "en": "Meat Saj" },
+          "name": { "ar": "صاج لحم", "en": "Meat Saj" },
           "desc": {
             "ar": "لحم مفروم مع طحينة وبقدونس وطماطم.",
             "en": "Minced meat with tahini, parsley and tomato."
