@@ -1,7 +1,7 @@
 /**
  * Builds the original SVG food illustrations and branch map cards from the
  * same menu data the templates use. Run with `node scripts/make-visuals.mjs`
- * after changing an item's `art` block. The generated files are committed so
+ * after changing an item's `art` block. The finished files are committed so
  * a static build never needs to run this step.
  */
 import fs from 'node:fs';

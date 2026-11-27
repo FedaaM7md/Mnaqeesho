@@ -34,7 +34,7 @@ Lalezar is the display face (rounded, warm, available in Arabic and Latin) and T
 
 Arabic gets no letter-spacing, uppercase transform or monospace treatment. English-only tracking is scoped to `[lang="en"]`.
 
-## Shared menu data and generated illustrations
+## Shared menu data and drawn illustrations
 
 `content/data/menu.json` holds the categories, 45 items, sizes, badges and the four featured IDs. The build enriches it into the shape templates need: bilingual alt text, a badge list, a default size, a price floor and a JSON-safe size-options attribute for the basket. The home best sellers are selected by ID from the same source, so a price change happens once.
 

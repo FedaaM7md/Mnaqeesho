@@ -145,7 +145,7 @@ Every image slot is content-driven. Put the photo in `public/visuals/` and point
 }
 ```
 
-Use JPG, PNG or WebP, keep the intrinsic `width`/`height`, and write a specific alt text in both languages. Menu items inherit the generated illustration when no `image` is set; add an `image` object to an item to override it. The hero and story use their page `image` objects. A category cover can be set with `cover` and `coverAlt`, or with an `image` object like any other slot. Branch maps are set in `branches.json`.
+Use JPG, PNG or WebP, keep the intrinsic `width`/`height`, and write a specific alt text in both languages. Menu items use their drawn illustration when no `image` is set; add an `image` object to an item to override it. The hero and story use their page `image` objects. A category cover can be set with `cover` and `coverAlt`, or with an `image` object like any other slot. Branch maps are set in `branches.json`.
 
 ### Branches and hours
 

@@ -31,7 +31,7 @@ The check covers:
 
 - all four pages in Arabic and English, with the correct `lang` and `dir`;
 - unique titles and descriptions, canonical, `hreflang` ar/en/x-default and a working language switch;
-- one `h1` per page, no duplicate ids, JSON-LD validity and no unfinished or tool-branded copy;
+- one `h1` per page, no duplicate ids, JSON-LD validity and no unfinished placeholder copy;
 - every internal link and anchor, every local asset, image alt text and `width`/`height`;
 - the footer copyright and credit, the sticky WhatsApp action and the order basket on every page;
 - the strict CSP, no inline scripts, no inline style attributes, no `unsafe-eval` and no `unsafe-inline`;
