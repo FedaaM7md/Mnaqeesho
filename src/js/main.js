@@ -1,25 +1,23 @@
-import { initDrawer } from './modules/drawer.js';
-import { initDialogs } from './modules/dialog.js';
-import { initTabs } from './modules/tabs.js';
-import { initFilters } from './modules/filters.js';
-import { initSliders } from './modules/slider.js';
-import { initLightbox } from './modules/lightbox.js';
-import { initForms } from './modules/form.js';
-import { initCart } from './modules/cart.js';
-import { initReveal } from './modules/reveal.js';
 import { initHeader } from './modules/header.js';
+import { initDrawer } from './modules/drawer.js';
+import { initReveal } from './modules/reveal.js';
+import { initSliders } from './modules/slider.js';
+import { initForms } from './modules/form.js';
+import { initMenu } from './modules/menu.js';
+import { initBasket } from './modules/basket.js';
+import { initTimeline } from './modules/timeline.js';
+import { initBranches } from './modules/branches.js';
 
 function boot() {
   initHeader();
   initDrawer();
-  initDialogs();
-  initTabs();
-  initFilters();
-  initSliders();
-  initLightbox();
-  initForms();
-  initCart();
   initReveal();
+  initSliders();
+  initForms();
+  initMenu();
+  initBasket();
+  initTimeline();
+  initBranches();
 }
 
 if (document.readyState === 'loading') {
