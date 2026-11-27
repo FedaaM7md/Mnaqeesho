@@ -187,14 +187,17 @@ function prepareShared(source) {
       category.nameEn = category.name?.en || '';
       category.itemCount = (category.items || []).length;
       category.cover =
+        category.image?.src ||
         category.cover ||
         (category.items?.[0]
           ? `/visuals/menu/${category.items[0].id}.svg`
           : '/visuals/hero-oven.svg');
-      category.coverAlt = {
-        ar: `${category.name.ar} — رسم توضيحي`,
-        en: `${category.name.en} — illustration`
-      };
+      category.coverAlt =
+        category.image?.alt ||
+        category.coverAlt || {
+          ar: `${category.name.ar} — رسم توضيحي`,
+          en: `${category.name.en} — illustration`
+        };
 
       for (const item of category.items || []) {
         item.nameAr = item.name?.ar || '';

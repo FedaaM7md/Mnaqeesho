@@ -56,13 +56,13 @@ dist/en/about/index.html         47.31 kB
 dist/ar/about/index.html         51.86 kB
 dist/en/branches/index.html      53.90 kB
 dist/ar/branches/index.html      59.33 kB
-dist/en/index.html               72.12 kB
-dist/ar/index.html               77.79 kB
+dist/en/index.html               72.11 kB
+dist/ar/index.html               77.77 kB
 dist/en/menu/index.html         157.70 kB
-dist/ar/menu/index.html         167.75 kB
+dist/ar/menu/index.html         167.71 kB
 dist/assets/style-DYQUIjQ9.css   89.17 kB
 dist/assets/main-1q2VDYHB.js     24.21 kB
-✓ built in 801ms
+✓ built in 680ms
 ```
 
 The runtime bundle is **113.38 kB** of CSS + JS before gzip, under the 150 kB target. The menu HTML is larger because all 45 items are real HTML for SEO; the 45 illustrations are lazy-loaded.
