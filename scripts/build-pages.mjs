@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { createTemplateEngine } from './lib/template.mjs';
 import {
   absoluteUrl,
+  loadData,
   loadPages,
   loadSite,
   localeMeta,
@@ -165,6 +166,186 @@ function validate(site, pages) {
   }
 }
 
+/**
+ * Shared content is written once and used by several pages. Two small
+ * enrichment passes keep templates free of lookups the tiny engine cannot
+ * express (for example, resolving a badge code to its bilingual label).
+ */
+function prepareShared(source) {
+  const data = JSON.parse(JSON.stringify(source || {}));
+
+  if (data.menu) {
+    const menu = data.menu;
+    const labels = menu.badges || {};
+    const allItems = [];
+    let categoryIndex = 0;
+
+    for (const category of menu.categories || []) {
+      category.number = String(categoryIndex + 1).padStart(2, '0');
+      categoryIndex += 1;
+      category.nameAr = category.name?.ar || '';
+      category.nameEn = category.name?.en || '';
+      category.itemCount = (category.items || []).length;
+      category.cover =
+        category.cover ||
+        (category.items?.[0]
+          ? `/visuals/menu/${category.items[0].id}.svg`
+          : '/visuals/hero-oven.svg');
+      category.coverAlt = {
+        ar: `${category.name.ar} — رسم توضيحي`,
+        en: `${category.name.en} — illustration`
+      };
+
+      for (const item of category.items || []) {
+        item.nameAr = item.name?.ar || '';
+        item.nameEn = item.name?.en || '';
+        item.descAr = item.desc?.ar || '';
+        item.descEn = item.desc?.en || '';
+        item.categoryName = category.name;
+        item.categoryId = category.id;
+        item.badgesAttr = (item.badges || []).join(' ');
+        item.badgeList = (item.badges || []).map((code) => ({
+          code,
+          label: labels[code] || { ar: code, en: code }
+        }));
+
+        if (Array.isArray(item.sizes) && item.sizes.length > 0) {
+          item.hasSizes = true;
+          for (const size of item.sizes) {
+            size.labelAr = size.label?.ar || '';
+            size.labelEn = size.label?.en || '';
+          }
+          item.priceFrom = Math.min(...item.sizes.map((size) => size.price));
+          item.defaultSizeCode = item.sizes[0].code;
+          item.defaultSizeLabel = item.sizes[0].label;
+          item.defaultSizeLabelAr = item.sizes[0].labelAr;
+          item.defaultSizeLabelEn = item.sizes[0].labelEn;
+          item.defaultPrice = item.sizes[0].price;
+        } else {
+          item.hasSizes = false;
+          item.priceFrom = item.price;
+          item.defaultSizeCode = '';
+          item.defaultSizeLabel = '';
+          item.defaultSizeLabelAr = '';
+          item.defaultSizeLabelEn = '';
+          item.defaultPrice = item.price;
+        }
+
+        item.sizeOptionsAttr = JSON.stringify(
+          (item.sizes || []).map((size) => ({
+            code: size.code,
+            labelAr: size.labelAr,
+            labelEn: size.labelEn,
+            price: size.price
+          }))
+        );
+
+        if (!item.image) {
+          item.image = {
+            src: `/visuals/menu/${item.id}.svg`,
+            alt: {
+              ar: `${item.name.ar} — رسم توضيحي`,
+              en: `${item.name.en} — illustration`
+            },
+            width: 600,
+            height: 600
+          };
+        }
+
+        allItems.push(item);
+      }
+    }
+
+    menu.bestsellers = (menu.featured || [])
+      .map((id) => allItems.find((item) => item.id === id))
+      .filter(Boolean);
+    menu.totalItems = allItems.length;
+  }
+
+  return data;
+}
+
+const ARABIC_DIGITS = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+
+function formatClock(raw, locale) {
+  const [hourPart, minutePart] = String(raw).split(':');
+  let hour = Number(hourPart);
+  const minute = Number(minutePart || 0);
+  let period;
+
+  if (hour === 24 || hour === 0) {
+    hour = 12;
+    period = locale === 'ar' ? 'ص' : 'am';
+  } else if (hour >= 12) {
+    hour = hour > 12 ? hour - 12 : 12;
+    period = locale === 'ar' ? 'م' : 'pm';
+  } else {
+    period = locale === 'ar' ? 'ص' : 'am';
+  }
+
+  let label = `${hour}:${String(minute).padStart(2, '0')}`;
+  if (locale === 'ar') {
+    label = label.replace(/\d/g, (digit) => ARABIC_DIGITS[Number(digit)]);
+  }
+  return `${label} ${period}`;
+}
+
+function enrichBranches(data, siteData, locale) {
+  if (!data.branches || !Array.isArray(data.branches.items)) return data;
+  const days = siteData.days || [];
+  data.branches.items = data.branches.items.map((branch, branchIndex) => {
+    const number = String(branch.whatsapp || '').replace(/[^\d]/g, '');
+    const intro = branch.whatsappIntro ? `?text=${encodeURIComponent(branch.whatsappIntro)}` : '';
+    const hours = (branch.hours || []).map((day, index) => ({
+      ...day,
+      day: days[index] || '',
+      openLabel: formatClock(day.open, locale),
+      closeLabel: formatClock(day.close, locale),
+      rangeLabel: `${formatClock(day.open, locale)} – ${formatClock(day.close, locale)}`
+    }));
+    return {
+      ...branch,
+      number: String(branchIndex + 1).padStart(2, '0'),
+      hours,
+      phoneUrl: `tel:${String(branch.phone || '').replace(/[^\d+]/g, '')}`,
+      whatsappUrl: `https://wa.me/${number}${intro}`,
+      mapsUrl:
+        branch.mapsUrl ||
+        `https://maps.google.com/?q=${encodeURIComponent(`${branch.lat},${branch.lng}`)}`,
+      href: localeUrl(locale, `/branches/#branch-${branch.id}`),
+      schedule: hours.map((day) => `${day.open}-${day.close}`).join(',')
+    };
+  });
+  return data;
+}
+
+/**
+ * Content authors write internal links as `/menu/` or `/#contact` without a
+ * language prefix. Localise every `href` in the page data so both languages
+ * keep pointing at their own copy of the page.
+ */
+function localizeContentLinks(value, locale) {
+  if (Array.isArray(value)) {
+    for (const item of value) localizeContentLinks(item, locale);
+    return value;
+  }
+  if (!value || typeof value !== 'object') return value;
+  for (const [key, item] of Object.entries(value)) {
+    if (
+      key === 'href' &&
+      typeof item === 'string' &&
+      item.startsWith('/') &&
+      !item.startsWith('//') &&
+      !/^\/(ar|en)(\/|$)/.test(item)
+    ) {
+      value[key] = localeUrl(locale, item);
+    } else {
+      localizeContentLinks(item, locale);
+    }
+  }
+  return value;
+}
+
 function emailLink(email) {
   return `mailto:${email}`;
 }
@@ -173,10 +354,11 @@ function phoneLink(phone) {
   return `tel:${String(phone).replace(/[^\d+]/g, '')}`;
 }
 
-function buildContext({ site, page, locale, nav, languages }) {
+function buildContext({ site, page, locale, nav, languages, shared }) {
   const base = normalizeBaseUrl(site.baseUrl);
   const siteData = localize(site, locale);
-  const pageData = localize(page[locale], locale);
+  const pageData = localizeContentLinks(localize(page[locale], locale), locale);
+  const sharedData = enrichBranches(localize(shared, locale), siteData, locale);
   pageData.key = page.key;
   pageData.path = page.path;
   pageData.template = page.template;
@@ -212,7 +394,6 @@ function buildContext({ site, page, locale, nav, languages }) {
     iconSvg: socialIcon(item.icon)
   }));
   siteData.cartKey = site.cartKey || 'site-cart';
-  siteData.cart = siteData.cart || { added: '', removed: '' };
 
   const ogImageSetting = (site.assets && site.assets.ogImage) || 'auto';
   const ogImage =
@@ -235,7 +416,12 @@ function buildContext({ site, page, locale, nav, languages }) {
     ...pageData,
     site: siteData,
     page: pageData,
+    data: sharedData,
     nav: navData,
+    homeHref: localeUrl(locale, '/'),
+    menuHref: localeUrl(locale, '/menu/'),
+    branchesHref: localeUrl(locale, '/branches/'),
+    aboutHref: localeUrl(locale, '/about/'),
     lang: entry.code,
     dir: entry.dir || (entry.code === 'ar' ? 'rtl' : 'ltr'),
     isRtl: (entry.dir || (entry.code === 'ar' ? 'rtl' : 'ltr')) === 'rtl',
@@ -258,8 +444,10 @@ function buildContext({ site, page, locale, nav, languages }) {
       otherName: languages.find((item) => item.code === otherEntry.code).name,
       url: localeUrl(otherEntry.code, page.path)
     },
-    fontPreload: locale === 'ar' ? '/fonts/readex-pro-arabic.woff2' : '/fonts/readex-pro-latin.woff2',
-    fontFamilyLabel: locale === 'ar' ? 'Readex Pro Arabic' : 'Readex Pro Latin',
+    fontPreload:
+      locale === 'ar' ? '/fonts/tajawal-arabic-400.woff2' : '/fonts/tajawal-latin-400.woff2',
+    displayFontPreload:
+      locale === 'ar' ? '/fonts/lalezar-arabic.woff2' : '/fonts/lalezar-latin.woff2',
     csp: buildCsp(site),
     favicon,
     themeColor: (site.theme && site.theme.ink) || '#0f1d2a',
@@ -271,6 +459,7 @@ function buildContext({ site, page, locale, nav, languages }) {
 function main() {
   const site = loadSite(root);
   const pages = loadPages(root);
+  const shared = prepareShared(loadData(root));
   validate(site, pages);
 
   const languages = site.locales.map((entry) => ({ code: entry.code, name: entry.name }));
@@ -284,7 +473,8 @@ function main() {
         page,
         locale: entry.code,
         nav: site.nav,
-        languages
+        languages,
+        shared
       });
       context.body = engine.render(`pages/${page.template}.html`, context);
       const html = engine.render('layouts/base.html', context);
@@ -312,7 +502,7 @@ function main() {
     description: localize(site.brand.tagline, site.defaultLocale),
     target: localeUrl(site.defaultLocale, '/'),
     fontPreload:
-      site.defaultLocale === 'ar' ? '/fonts/readex-pro-arabic.woff2' : '/fonts/readex-pro-latin.woff2'
+      site.defaultLocale === 'ar' ? '/fonts/tajawal-arabic-400.woff2' : '/fonts/tajawal-latin-400.woff2'
   };
   writeFile(path.join(root, 'index.html'), engine.render('root-redirect.html', redirectContext));
 

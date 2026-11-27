@@ -1,0 +1,250 @@
+{
+  "key": "menu",
+  "path": "/menu/",
+  "template": "menu",
+  "order": 2,
+  "ar": {
+    "isMenu": true,
+    "title": "القائمة — مناقيشو",
+    "description": "قائمة مناقيشو: ٤٥ صنفًا من المناقيش والفطائر والصاج والحلويات الشرقية والمشروبات. تصفّح، أضف إلى السلة، وأرسل طلبك عبر واتساب.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "name": "قائمة مناقيشو",
+      "description": "مناقيش وفطائر وصاج وحلويات شرقية ومشروبات، تُخبز عند الطلب.",
+      "inLanguage": "ar",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "مناقيش",
+          "description": "عجينة تُترك اثنتي عشرة ساعة وتُخبز على الحجر."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "فطائر",
+          "description": "قطع صغيرة بحشوات البيت."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "صاج",
+          "description": "رقيقة على الصاج الساخن."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "معجنات حلوة",
+          "description": "معجنات الفرن الصباحية."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "حلويات شرقية",
+          "description": "كنافة وبقلاوة ومعمول وحلاوة الجبن."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "مقبلات",
+          "description": "أطباق صغيرة للمشاركة."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "مشروبات ساخنة",
+          "description": "قهوة وشاي ومشروبات حليب."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "مشروبات باردة",
+          "description": "عصائر ومشروبات منعشة."
+        }
+      ]
+    },
+    "masthead": {
+      "eyebrow": "قائمة الفرن",
+      "title": "كل ما يخرج من فرننا، في مكان واحد.",
+      "lead": "٤٥ صنفًا بين المناقيش والفطائر والصاج والحلويات. اختر ما تحب، أضفه إلى سلة الطلب، ثم أرسل طلبك عبر واتساب.",
+      "chips": [
+        "٤٥ صنفًا",
+        "٨ أقسام",
+        "خبز عند الطلب"
+      ],
+      "note": "الأسعار بالريال السعودي وتشمل ضريبة القيمة المضافة."
+    },
+    "toolbar": {
+      "searchLabel": "ابحث في القائمة",
+      "searchPlaceholder": "ابحث عن صنف أو مكوّن",
+      "filterLabel": "تصفية حسب الشارة",
+      "categoriesLabel": "أقسام القائمة",
+      "all": "الكل",
+      "status": "{n} صنفًا معروضًا",
+      "emptyTitle": "لا يوجد صنف بهذا الوصف.",
+      "emptyBody": "جرّب كلمة أخرى، أو أعد ضبط البحث والتصفية.",
+      "reset": "أعد ضبط التصفية",
+      "basket": "سلة الطلب"
+    },
+    "list": {
+      "add": "أضف إلى الطلب",
+      "sizeLabel": "اختر الحجم",
+      "from": "يبدأ من",
+      "countLabel": "صنفًا"
+    },
+    "notes": {
+      "title": "ثلاث ملاحظات صغيرة.",
+      "allergen": "لطلب خالٍ من مسببات حساسية معينة، اذكر ذلك في ملاحظة الصنف أو راسلنا على واتساب قبل الطلب.",
+      "vat": "الأسعار تشمل ضريبة القيمة المضافة.",
+      "fresh": "تُحضَّر جميع الأصناف عند الطلب، وقد يختلف وقت الجاهزية في أوقات الذروة.",
+      "eyebrow": "قبل أن تطلب"
+    },
+    "steps": {
+      "eyebrow": "ثلاث خطوات",
+      "title": "من الاختيار إلى الفرن.",
+      "items": [
+        {
+          "number": "٠١",
+          "title": "اختر أصنافك",
+          "body": "أضف ما تحب إلى سلة الطلب، وحدّد الحجم والكمية والملاحظات."
+        },
+        {
+          "number": "٠٢",
+          "title": "راجع وأرسل",
+          "body": "اختر الفرع وطريقة الاستلام، ثم أرسل الرسالة الجاهزة عبر واتساب."
+        },
+        {
+          "number": "٠٣",
+          "title": "استلم أو وصّل",
+          "body": "نجهّز طلبك ساخنًا للاستلام من الفرع أو للتوصيل داخل الرياض."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "لم تجد ما تبحث عنه؟",
+      "title": "اسألنا، ونجهّز لك ما تحب.",
+      "lead": "لطلبات المناسبات، أو التعديلات الخاصة، أو الاستفسار عن مسببات الحساسية، راسلنا على واتساب وسنرد قبل تجهيز الطلب.",
+      "primary": "راسلنا على واتساب",
+      "secondary": {
+        "label": "أوقات الفروع",
+        "href": "/branches/"
+      }
+    }
+  },
+  "en": {
+    "isMenu": true,
+    "title": "Menu — Manaqeesho",
+    "description": "The Manaqeesho menu: 45 items of manakish, fatayer, saj, oriental sweets and drinks. Browse, add to your basket and send the order on WhatsApp.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "name": "Manaqeesho Menu",
+      "description": "Manakish, fatayer, saj, oriental sweets and drinks, baked to order.",
+      "inLanguage": "en",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Manakish",
+          "description": "Dough rested for twelve hours and baked on stone."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Fatayer",
+          "description": "Small pastries with house fillings."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Saj",
+          "description": "Thin bread on the hot saj."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Sweet Pastries",
+          "description": "Morning pastries from the oven."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Oriental Sweets",
+          "description": "Kunafa, baklava, maamoul and halawet el jibn."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Mezze",
+          "description": "Small plates to share."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Hot Drinks",
+          "description": "Coffee, tea and milk drinks."
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Cold Drinks",
+          "description": "Juices and refreshing drinks."
+        }
+      ]
+    },
+    "masthead": {
+      "eyebrow": "The oven list",
+      "title": "Everything that leaves our oven, in one place.",
+      "lead": "45 items across manakish, fatayer, saj and sweets. Choose what you like, add it to your basket, then send the order on WhatsApp.",
+      "chips": [
+        "45 items",
+        "8 sections",
+        "Baked to order"
+      ],
+      "note": "Prices are in Saudi riyals and include VAT."
+    },
+    "toolbar": {
+      "searchLabel": "Search the menu",
+      "searchPlaceholder": "Search an item or ingredient",
+      "filterLabel": "Filter by badge",
+      "categoriesLabel": "Menu sections",
+      "all": "All",
+      "status": "{n} items shown",
+      "emptyTitle": "No item matches that.",
+      "emptyBody": "Try another word, or reset the search and filters.",
+      "reset": "Reset filters",
+      "basket": "Order basket"
+    },
+    "list": {
+      "add": "Add to order",
+      "sizeLabel": "Choose a size",
+      "from": "From",
+      "countLabel": "items"
+    },
+    "notes": {
+      "title": "Three small notes.",
+      "allergen": "For an allergy-safe order, add a note to the item or message us on WhatsApp before ordering.",
+      "vat": "Prices include VAT.",
+      "fresh": "Every item is made to order; preparation time can vary at peak hours.",
+      "eyebrow": "Before you order"
+    },
+    "steps": {
+      "eyebrow": "Three steps",
+      "title": "From choice to oven.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Choose your items",
+          "body": "Add what you like to the basket, then set the size, quantity and notes."
+        },
+        {
+          "number": "02",
+          "title": "Review and send",
+          "body": "Choose a branch and fulfilment, then send the prepared message on WhatsApp."
+        },
+        {
+          "number": "03",
+          "title": "Pick up or receive",
+          "body": "We prepare your order hot for branch pickup or delivery across Riyadh."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Can't find what you need?",
+      "title": "Ask us, and we will make it.",
+      "lead": "For larger gatherings, special changes or allergy questions, message us on WhatsApp and we will answer before the order is prepared.",
+      "primary": "Message us on WhatsApp",
+      "secondary": {
+        "label": "Branch hours",
+        "href": "/branches/"
+      }
+    }
+  }
+}

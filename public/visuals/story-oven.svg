@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E1"/>
+      <stop offset="1" stop-color="#F0E0C2"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F6C15A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#F6C15A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fire" cx="50%" cy="72%" r="62%">
+      <stop offset="0" stop-color="#FBD27A"/>
+      <stop offset=".4" stop-color="#E08A34"/>
+      <stop offset=".8" stop-color="#8E3F22"/>
+      <stop offset="1" stop-color="#2E2118"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B6446"/>
+      <stop offset="1" stop-color="#3B442B"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDB27A"/>
+      <stop offset="1" stop-color="#B98950"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="ovenMouth">
+      <path d="M136 618V448c0-74 56-120 122-120s122 46 122 120v170Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="700" fill="url(#wall)"/>
+  <g opacity=".22" stroke="#D8C5A2" stroke-width="1">
+    <path d="M0 80h900M0 160h900M0 240h900M0 320h900M0 400h900M0 480h900"/>
+    <path d="M60 0v700M140 0v700M220 0v700M300 0v700M380 0v700M460 0v700M540 0v700M620 0v700M700 0v700M780 0v700M860 0v700"/>
+  </g>
+  <circle cx="250" cy="420" r="260" fill="url(#warm)"/>
+  <circle cx="710" cy="220" r="200" fill="url(#warm)" opacity=".7"/>
+
+  <!-- floor -->
+  <rect x="0" y="600" width="900" height="100" fill="#E4CFA8"/>
+  <g stroke="#D2BA91" stroke-width="2" opacity=".65">
+    <path d="M0 600h900M0 640h900M0 680h900"/>
+    <path d="M60 600v100M180 600v100M300 600v100M420 600v100M540 600v100M660 600v100M780 600v100"/>
+  </g>
+
+  <!-- oven hood -->
+  <path d="M88 222 142 96h236l52 126Z" fill="url(#stone)" stroke="#303826" stroke-width="5"/>
+  <path d="M126 188h316l22 34H104Z" fill="#67724F" opacity=".5"/>
+  <path d="M232 96V52h76v44" fill="#4C553C" stroke="#303826" stroke-width="5"/>
+  <g stroke="#7A855E" stroke-width="2" opacity=".5">
+    <path d="M112 154h332M100 188h352M90 222h372"/>
+  </g>
+
+  <!-- oven body -->
+  <ellipse cx="258" cy="640" rx="230" ry="26" fill="#8E6B3E" opacity=".22" filter="url(#blur)"/>
+  <path d="M58 620V332c0-112 88-178 198-178s198 66 198 178v288Z" fill="url(#stone)" stroke="#303826" stroke-width="6"/>
+  <g fill="none" stroke="#77825A" stroke-width="2" opacity=".55">
+    <path d="M78 386c0-96 80-158 178-158s178 62 178 158"/>
+    <path d="M90 468c0-80 74-130 166-130s166 50 166 130"/>
+    <path d="M102 550c0-64 70-104 154-104s154 40 154 104"/>
+    <path d="M168 220v-44M258 200v-42M348 220v-44"/>
+  </g>
+  <g fill="#67724F" opacity=".35">
+    <rect x="132" y="280" width="42" height="70" rx="5"/>
+    <rect x="330" y="280" width="42" height="70" rx="5"/>
+    <rect x="196" y="246" width="42" height="52" rx="5"/>
+    <rect x="280" y="246" width="42" height="52" rx="5"/>
+  </g>
+
+  <!-- oven mouth -->
+  <path d="M112 620V448c0-88 66-142 146-142s146 54 146 142v172" fill="#241E17"/>
+  <g clip-path="url(#ovenMouth)">
+    <rect x="136" y="306" width="244" height="314" fill="url(#fire)"/>
+    <ellipse cx="258" cy="590" rx="104" ry="58" fill="#F6C15A" opacity=".5"/>
+    <path d="M210 618c-12-42 2-74 30-94-2 32 10 44 18 68 8 24-6 30-20 30-10 0-20 0-28-4Z" fill="#F8CF77"/>
+    <path d="M282 618c4-36 22-58 44-72-2 28 8 44 2 62-6 22-24 24-46 10Z" fill="#E8A03B"/>
+    <g fill="#FDE3A0" opacity=".7">
+      <circle cx="228" cy="552" r="3.4"/>
+      <circle cx="290" cy="536" r="2.8"/>
+      <circle cx="262" cy="576" r="3.8"/>
+    </g>
+  </g>
+  <path d="M112 620V448c0-88 66-142 146-142s146 54 146 142v172" fill="none" stroke="#2A3122" stroke-width="24"/>
+  <path d="M112 620V448c0-88 66-142 146-142s146 54 146 142v172" fill="none" stroke="#7A855E" stroke-width="6" opacity=".55"/>
+
+  <!-- peel leaning on oven -->
+  <g transform="rotate(16 420 520)">
+    <rect x="396" y="300" width="34" height="280" rx="17" fill="url(#wood)" stroke="#946031" stroke-width="4"/>
+    <ellipse cx="413" cy="294" rx="58" ry="78" fill="url(#wood)" stroke="#946031" stroke-width="4"/>
+    <ellipse cx="413" cy="294" rx="44" ry="62" fill="none" stroke="#F0CB90" stroke-width="3" opacity=".4"/>
+    <circle cx="413" cy="560" r="7" fill="#F7EDD9" opacity=".3"/>
+  </g>
+
+  <!-- hanging lamp -->
+  <path d="M690 0v122" stroke="#5B4B36" stroke-width="4"/>
+  <path d="M652 122h76l-14 46h-48Z" fill="#B98950" stroke="#6E5434" stroke-width="4"/>
+  <ellipse cx="690" cy="176" rx="22" ry="10" fill="#EFC05A"/>
+  <circle cx="690" cy="190" r="44" fill="#F6C15A" opacity=".22" filter="url(#blur)"/>
+  <ellipse cx="690" cy="254" rx="120" ry="80" fill="#F6C15A" opacity=".12" filter="url(#blur)"/>
+
+  <!-- wall shelf -->
+  <g>
+    <rect x="584" y="334" width="286" height="18" rx="6" fill="url(#wood)" stroke="#946031" stroke-width="3"/>
+    <path d="M604 352v28M850 352v28" stroke="#946031" stroke-width="8" stroke-linecap="round"/>
+    <g>
+      <rect x="604" y="278" width="58" height="58" rx="10" fill="#DCE2C8" stroke="#AEB994" stroke-width="3"/>
+      <rect x="614" y="262" width="38" height="20" rx="5" fill="#87965C"/>
+      <path d="M620 294h26" stroke="#87965C" stroke-width="4" stroke-linecap="round"/>
+      <rect x="678" y="292" width="48" height="44" rx="8" fill="#E9C25C" stroke="#B98950" stroke-width="3"/>
+      <rect x="690" y="280" width="24" height="14" rx="4" fill="#B98950"/>
+      <path d="M744 336v-32c0-26 20-40 40-40s40 14 40 40v32" fill="#F2E4C6" stroke="#C9B48D" stroke-width="3"/>
+      <path d="M754 300h60M762 286h44" stroke="#C9B48D" stroke-width="3" opacity=".7"/>
+      <ellipse cx="824" cy="332" rx="24" ry="6" fill="#87965C" opacity=".5"/>
+    </g>
+  </g>
+
+  <!-- counter -->
+  <rect x="304" y="530" width="596" height="26" rx="8" fill="url(#wood)" stroke="#946031" stroke-width="4"/>
+  <rect x="332" y="556" width="20" height="118" fill="#B98950"/>
+  <rect x="840" y="556" width="20" height="118" fill="#B98950"/>
+  <path d="M330 540h500" stroke="#F0CB90" stroke-width="3" opacity=".4"/>
+
+  <!-- bread board -->
+  <ellipse cx="576" cy="560" rx="160" ry="20" fill="#8E6B3E" opacity=".2"/>
+  <ellipse cx="576" cy="526" rx="156" ry="46" fill="#DDB27A" stroke="#946031" stroke-width="4"/>
+  <ellipse cx="576" cy="520" rx="136" ry="34" fill="none" stroke="#F0CB90" stroke-width="3" opacity=".4"/>
+
+  <!-- folded manakish on board -->
+  <g transform="translate(540 492) rotate(-8)">
+    <path d="M-120 30C-120-54-58-104 0-104s120 50 120 104c0 12-18 18-54 18h-132c-36 0-54-6-54-18Z" fill="#DFAE67" stroke="#B9813F" stroke-width="3"/>
+    <path d="M-96 28C-96-38-46-78 0-78s96 40 96 78c0 6-14 10-42 10h-108c-28 0-42-4-42-10Z" fill="#5C6C39"/>
+    <g fill="#F4D9A0">
+      <ellipse cx="-54" cy="-10" rx="5" ry="2.6" transform="rotate(18 -54 -10)"/>
+      <ellipse cx="-18" cy="-34" rx="5" ry="2.6" transform="rotate(-20 -18 -34)"/>
+      <ellipse cx="24" cy="-14" rx="5" ry="2.6" transform="rotate(34 24 -14)"/>
+      <ellipse cx="56" cy="-44" rx="5" ry="2.6" transform="rotate(-8 56 -44)"/>
+      <ellipse cx="66" cy="4" rx="5" ry="2.6" transform="rotate(28 66 4)"/>
+    </g>
+    <path d="M-80 26c42 8 118 8 160 0" stroke="#B9813F" stroke-width="2" opacity=".45" fill="none"/>
+  </g>
+  <g transform="translate(660 500) rotate(8)">
+    <path d="M-108 24C-108-50-52-94 0-94s108 44 108 94c0 10-16 16-48 16h-120c-32 0-48-6-48-16Z" fill="#EFCB90" stroke="#B9813F" stroke-width="3"/>
+    <path d="M-84 22C-84-34-42-68 0-68s84 34 84 68c0 6-12 8-36 8h-96c-24 0-36-2-36-8Z" fill="#F0CB6E"/>
+    <g fill="#DCA94A">
+      <ellipse cx="-34" cy="-6" rx="9" ry="5"/>
+      <ellipse cx="18" cy="-22" rx="7" ry="4"/>
+      <ellipse cx="44" cy="0" rx="8" ry="4.4"/>
+    </g>
+  </g>
+
+  <!-- za'atar bowl -->
+  <g transform="translate(370 512)">
+    <ellipse cx="0" cy="14" rx="56" ry="12" fill="#8E6B3E" opacity=".2"/>
+    <path d="M-52-2c0 30 22 44 52 44s52-14 52-44Z" fill="#FBF3E1" stroke="#C9B48D" stroke-width="3"/>
+    <ellipse cy="-2" rx="52" ry="16" fill="#F3E6CB" stroke="#C9B48D" stroke-width="3"/>
+    <ellipse cy="-2" rx="40" ry="11" fill="#5C6C39"/>
+    <g fill="#F4D9A0">
+      <ellipse cx="-18" cy="-4" rx="3" ry="1.6"/>
+      <ellipse cx="8" cy="-7" rx="3" ry="1.6"/>
+      <ellipse cx="24" cy="0" rx="3" ry="1.6"/>
+    </g>
+  </g>
+
+  <!-- oil bottle -->
+  <g transform="translate(810 488)">
+    <path d="M-16-60h32v22c18 14 24 30 24 50v24c0 8-8 14-18 14h-44c-10 0-18-6-18-14V12c0-20 6-36 24-50Z" fill="#DCE2C8" opacity=".85" stroke="#87965C" stroke-width="3"/>
+    <rect x="-12" y="-82" width="24" height="24" rx="5" fill="#6B7A45"/>
+    <path d="M-30 16h60" stroke="#87965C" stroke-width="3" opacity=".6"/>
+    <path d="M-6-8c10 8 12 26 2 42" fill="none" stroke="#FBF3E1" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  </g>
+
+  <!-- olive branch on wall -->
+  <g fill="none" stroke="#6B7A45" stroke-width="4" stroke-linecap="round">
+    <path d="M700 108c32-34 72-48 120-44"/>
+    <path d="M744 94c-10-24 0-40 20-48 8 22-2 38-20 48Z" fill="#6B7A45" stroke="none"/>
+    <path d="M780 78c22-14 42-8 52 12-22 12-40 4-52-12Z" fill="#87965C" stroke="none"/>
+    <path d="M760 106c22-10 40-4 48 16-22 8-38 0-48-16Z" fill="#6B7A45" stroke="none"/>
+  </g>
+
+  <!-- flour sack -->
+  <path d="M66 566c-8-42 0-78 24-96 8 16 28 20 44 8 20 16 28 50 20 88Z" fill="#E7D6B5" stroke="#C9B48D" stroke-width="3"/>
+  <path d="M78 540c22 8 44 8 66 0" stroke="#C9B48D" stroke-width="3" opacity=".7" fill="none"/>
+  <g fill="#FFFDF6" opacity=".8">
+    <circle cx="104" cy="514" r="2.4"/>
+    <circle cx="128" cy="524" r="2"/>
+    <circle cx="88" cy="528" r="1.8"/>
+  </g>
+
+  <!-- dust and steam -->
+  <g fill="#FFFDF6" opacity=".65">
+    <circle cx="470" cy="424" r="3.4"/>
+    <circle cx="510" cy="390" r="2.4"/>
+    <circle cx="620" cy="414" r="2.8"/>
+    <circle cx="360" cy="292" r="2.2"/>
+  </g>
+  <g fill="none" stroke="#FFFDF6" stroke-linecap="round" opacity=".5">
+    <path d="M584 430c-10-24 14-34 2-56" stroke-width="5"/>
+    <path d="M628 414c-8-20 12-30 2-48" stroke-width="4"/>
+  </g>
+</svg>

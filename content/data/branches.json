@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "id": "yasmin",
+      "name": { "ar": "فرع الياسمين", "en": "Al Yasmin" },
+      "district": { "ar": "حي الياسمين، الرياض", "en": "Al Yasmin District, Riyadh" },
+      "summary": {
+        "ar": "الفرن الأول، وأقرب فرع إلى فريقنا. جلسة عائلية واسعة ومخبز مرئي.",
+        "en": "Our first oven and the branch closest to the team. A wide family room and an open bakery."
+      },
+      "phone": "+966 50 000 0000",
+      "whatsapp": "966500000000",
+      "whatsappIntro": {
+        "ar": "مرحبًا مناقيشو، أرغب في الطلب من فرع الياسمين.",
+        "en": "Hello Manaqeesho, I would like to order from the Al Yasmin branch."
+      },
+      "lat": 24.83,
+      "lng": 46.64,
+      "map": "/visuals/maps/branch-yasmin.svg",
+      "highlights": [
+        { "ar": "مخبز مرئي", "en": "Open bakery" },
+        { "ar": "جلسة عائلية", "en": "Family seating" },
+        { "ar": "مواقف مجانية", "en": "Free parking" }
+      ],
+      "hours": [
+        { "open": "06:00", "close": "24:00" },
+        { "open": "06:00", "close": "24:00" },
+        { "open": "06:00", "close": "24:00" },
+        { "open": "06:00", "close": "24:00" },
+        { "open": "06:00", "close": "24:00" },
+        { "open": "06:30", "close": "01:00" },
+        { "open": "06:00", "close": "01:00" }
+      ]
+    },
+    {
+      "id": "malqa",
+      "name": { "ar": "فرع الملقا", "en": "Al Malqa" },
+      "district": { "ar": "حي الملقا، الرياض", "en": "Al Malqa District, Riyadh" },
+      "summary": {
+        "ar": "فرن سريع للطلبات الخارجية، مع ركن قهوة صغير وباب للسيارات.",
+        "en": "A quick oven for takeaway, with a small coffee corner and a drive-up door."
+      },
+      "phone": "+966 50 000 0000",
+      "whatsapp": "966500000000",
+      "whatsappIntro": {
+        "ar": "مرحبًا مناقيشو، أرغب في الطلب من فرع الملقا.",
+        "en": "Hello Manaqeesho, I would like to order from the Al Malqa branch."
+      },
+      "lat": 24.79,
+      "lng": 46.61,
+      "map": "/visuals/maps/branch-malqa.svg",
+      "highlights": [
+        { "ar": "ركن قهوة", "en": "Coffee corner" },
+        { "ar": "طلب سريع", "en": "Quick pickup" },
+        { "ar": "مواقف قصيرة", "en": "Short-stay parking" }
+      ],
+      "hours": [
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "01:00" },
+        { "open": "07:00", "close": "01:00" }
+      ]
+    },
+    {
+      "id": "narjis",
+      "name": { "ar": "فرع النرجس", "en": "Al Narjis" },
+      "district": { "ar": "حي النرجس، الرياض", "en": "Al Narjis District, Riyadh" },
+      "summary": {
+        "ar": "أحدث فرع، بطاولات خشبية وواجهة تفتح على الحديقة الصغيرة.",
+        "en": "Our newest branch, with wooden tables and a front that opens onto a small garden."
+      },
+      "phone": "+966 50 000 0000",
+      "whatsapp": "966500000000",
+      "whatsappIntro": {
+        "ar": "مرحبًا مناقيشو، أرغب في الطلب من فرع النرجس.",
+        "en": "Hello Manaqeesho, I would like to order from the Al Narjis branch."
+      },
+      "lat": 24.85,
+      "lng": 46.68,
+      "map": "/visuals/maps/branch-narjis.svg",
+      "highlights": [
+        { "ar": "حديقة صغيرة", "en": "Small garden" },
+        { "ar": "طاولات خشبية", "en": "Wooden tables" },
+        { "ar": "كافيه مسائي", "en": "Evening cafe" }
+      ],
+      "hours": [
+        { "open": "06:00", "close": "23:30" },
+        { "open": "06:00", "close": "23:30" },
+        { "open": "06:00", "close": "23:30" },
+        { "open": "06:00", "close": "23:30" },
+        { "open": "06:00", "close": "23:30" },
+        { "open": "06:30", "close": "00:30" },
+        { "open": "06:00", "close": "00:30" }
+      ]
+    },
+    {
+      "id": "hittin",
+      "name": { "ar": "فرع حطين", "en": "Hittin" },
+      "district": { "ar": "حي حطين، الرياض", "en": "Hittin District, Riyadh" },
+      "summary": {
+        "ar": "فرع هادئ للعائلات، مع غرفة صغيرة للطلبات والمناسبات.",
+        "en": "A calm family branch, with a small room for orders and gatherings."
+      },
+      "phone": "+966 50 000 0000",
+      "whatsapp": "966500000000",
+      "whatsappIntro": {
+        "ar": "مرحبًا مناقيشو، أرغب في الطلب من فرع حطين.",
+        "en": "Hello Manaqeesho, I would like to order from the Hittin branch."
+      },
+      "lat": 24.77,
+      "lng": 46.6,
+      "map": "/visuals/maps/branch-hittin.svg",
+      "highlights": [
+        { "ar": "غرفة مناسبات", "en": "Gathering room" },
+        { "ar": "جلسة هادئة", "en": "Quiet seating" },
+        { "ar": "توصيل قريب", "en": "Nearby delivery" }
+      ],
+      "hours": [
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "07:00", "close": "24:00" },
+        { "open": "08:00", "close": "01:00" },
+        { "open": "07:00", "close": "01:00" }
+      ]
+    }
+  ]
+}

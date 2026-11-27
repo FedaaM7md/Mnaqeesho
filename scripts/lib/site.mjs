@@ -13,6 +13,16 @@ export function loadSite(root) {
   return readJson(file);
 }
 
+export function loadData(root) {
+  const folder = path.join(root, 'content', 'data');
+  if (!fs.existsSync(folder)) return {};
+  const data = {};
+  for (const name of fs.readdirSync(folder).filter((entry) => entry.endsWith('.json')).sort()) {
+    data[path.basename(name, '.json')] = readJson(path.join(folder, name));
+  }
+  return data;
+}
+
 export function loadPages(root) {
   const folder = path.join(root, 'content', 'pages');
   if (!fs.existsSync(folder)) {

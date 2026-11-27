@@ -84,53 +84,74 @@ export function makePng(width, height, paint) {
 }
 
 /**
- * Brand-neutral social card: a deep gradient, a fine grid and three
- * concentric rings. Deliberately no text, so it suits any brand tokens.
+ * Brand social card: a cream paper field, an olive oven arch, a saffron sun
+ * and a sesame-flecked manakish. Drawn from the same tokens as the site.
  */
 export function makeSocialCard(theme = {}) {
   const width = 1200;
   const height = 630;
-  const ink = hexToRgb(theme.ink, [15, 29, 42]);
-  const brand = hexToRgb(theme.brand, [31, 111, 92]);
-  const accent = hexToRgb(theme.accent, [217, 116, 74]);
-  const paper = hexToRgb(theme.paper, [247, 245, 240]);
+  const ink = hexToRgb(theme.ink, [38, 32, 24]);
+  const brand = hexToRgb(theme.brand, [67, 80, 47]);
+  const accent = hexToRgb(theme.accent, [217, 154, 43]);
+  const paper = hexToRgb(theme.paper, [248, 240, 223]);
+  const surface = hexToRgb(theme.surface, [255, 251, 242]);
+  const crust = [223, 174, 103];
+  const zaatar = [92, 108, 57];
+  const crustDark = [185, 129, 63];
 
-  const ringX = width * 0.76;
-  const ringY = height * 0.5;
+  const archX = 900;
+  const archTop = 215;
+  const archR = 235;
+  const ring = 36;
+  const seed = (x, y) => {
+    const n = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453;
+    return n - Math.floor(n);
+  };
 
   return makePng(width, height, (x, y) => {
-    const gx = x / width;
-    const gy = y / height;
-    let color = mix(ink, brand, Math.min(1, (gx * 0.7 + gy * 0.75) * 0.9));
-    color = mix(color, [4, 10, 18], Math.min(0.45, Math.max(0, (gx - 0.42) * 0.75)));
+    let color = paper.slice();
+    const glow = Math.max(0, 1 - Math.hypot(x - 330, y - 360) / 460);
+    color = mix(color, surface, glow * 0.55);
 
-    const glowDistance = Math.hypot(x - width * 0.82, y - height * 0.2);
-    const glow = Math.max(0, 1 - glowDistance / 520);
-    color = mix(color, accent, glow * glow * 0.22);
+    if (x % 24 === 0 || y % 24 === 0) color = mix(color, crustDark, 0.035);
 
-    const grid = (x % 72 === 0 || y % 72 === 0) ? 0.045 : 0;
-    color = mix(color, paper, grid);
-
-    const distance = Math.hypot(x - ringX, y - ringY);
-    const rings = [168, 244, 320];
-    for (const radius of rings) {
-      const edge = Math.abs(distance - radius);
-      if (edge < 1.15) {
-        color = mix(color, accent, 0.55);
-      } else if (edge < 2.4) {
-        color = mix(color, accent, 0.18);
-      }
+    const inArchTop = y <= archTop && y >= archTop - archR - ring;
+    const topDistance = Math.hypot(x - archX, y - archTop);
+    const inLegs = y > archTop && y < height;
+    const legDistance = Math.abs(Math.abs(x - archX) - archR);
+    if ((inArchTop && Math.abs(topDistance - archR) < ring) || (inLegs && legDistance < ring)) {
+      color = mix(color, brand, 0.96);
     }
 
-    if (distance < 6) color = mix(color, paper, 0.9);
+    const sunDistance = Math.hypot(x - archX, y - 330);
+    if (sunDistance < 88) color = mix(color, accent, 0.92);
 
-    const barDistance = Math.abs(x - width * 0.085);
-    if (barDistance < 3 && y > height * 0.16 && y < height * 0.84) {
-      color = mix(color, accent, 0.9);
+    const breadDistance = Math.hypot(x - 330, y - 390);
+    if (breadDistance < 182) color = mix(color, crustDark, 0.95);
+    if (breadDistance < 174) color = mix(color, crust, 1);
+    if (breadDistance < 150) color = mix(color, zaatar, 1);
+
+    if (breadDistance < 160 && breadDistance > 150) color = mix(color, crustDark, 0.3);
+
+    if (breadDistance < 146) {
+      const fleck = seed(x, y);
+      if (fleck > 0.94) color = mix(color, [74, 90, 45], 0.9);
+      else if (fleck > 0.89) color = mix(color, [239, 192, 90], 0.55);
     }
 
-    const vignette = Math.max(0, (Math.hypot(gx - 0.5, gy - 0.5) - 0.35) / 0.55);
-    color = mix(color, [3, 8, 14], Math.min(0.3, vignette * 0.3));
+    if (breadDistance < 190 && breadDistance > 182) {
+      const fleck = seed(x + 40, y - 20);
+      if (fleck > 0.93) color = mix(color, [248, 240, 223], 0.85);
+    }
+
+    for (let i = 0; i < 9; i += 1) {
+      const sx = 520 + i * 63;
+      const sy = 90 + ((i * 97) % 470);
+      if (Math.hypot(x - sx, y - sy) < 4) color = mix(color, crust, 0.8);
+    }
+
+    const vignette = Math.max(0, (Math.hypot(x - width * 0.5, y - height * 0.5) - 380) / 500);
+    color = mix(color, ink, Math.min(0.12, vignette * 0.12));
 
     return color.map((channel) => channel);
   });

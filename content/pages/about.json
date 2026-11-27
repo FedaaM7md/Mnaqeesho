@@ -1,0 +1,396 @@
+{
+  "key": "about",
+  "path": "/about/",
+  "template": "about",
+  "order": 4,
+  "ar": {
+    "title": "عن مناقيشو — الحكاية والاتصال",
+    "description": "حكاية مناقيشو من فرن واحد في الياسمين إلى أربعة أفران في الرياض، وقيمنا في العجينة والزعتر والحفاوة. تواصل معنا أو أرسل رسالة.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "عن مناقيشو",
+      "description": "حكاية فرن مناقيشو وقيمه وطرق التواصل.",
+      "mainEntity": {
+        "@type": "Restaurant",
+        "name": "مناقيشو",
+        "servesCuisine": "Levantine bakery",
+        "telephone": "+966500000000",
+        "email": "info@example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "الرياض",
+          "addressCountry": "SA"
+        }
+      }
+    },
+    "masthead": {
+      "eyebrow": "عن مناقيشو",
+      "title": "بدأنا بفرن واحد، وبقيت الوصفة نفسها.",
+      "lead": "من فرن صغير في حي الياسمين إلى أربعة أفران في الرياض. تغيّر المكان، وبقيت العجينة تُترك ليلًا والزعتر يُخلط صباحًا.",
+      "chips": [
+        "منذ ٢٠١٤",
+        "أربعة أفران",
+        "عجينة ليلية"
+      ]
+    },
+    "story": {
+      "eyebrow": "الحكاية",
+      "title": "فرن بدأ بحاجة بسيطة: خبز طازج يليق بالحي.",
+      "image": {
+        "src": "/visuals/story-oven.svg",
+        "alt": "فرن حجري مضاء بلهب دافئ ورفوف خشبية عليها مناقيش",
+        "width": 900,
+        "height": 700
+      },
+      "paragraphs": [
+        "في صيف ٢٠١٤، افتتحنا فرنًا صغيرًا في حي الياسمين بثلاث وصفات فقط: زعتر، وجبنة، ولحمة. لم تكن هناك قائمة طويلة، بل فرن حجري وطاولة خشبية ورائحة تخرج إلى الشارع قبل أن يفتح الباب.",
+        "تعلّمنا من أول سنة أن النجاح ليس في عدد الأصناف، بل في ثبات الطعم. لذلك ثبتنا العجينة على تخمير بطيء، وبدأنا نطحن الزعتر ونخلطه كل صباح بدل أن نعتمد على خلطة جاهزة.",
+        "اليوم، أربعة أفران في الرياض ومطبخ حلويات مستقل. ومع ذلك، ما زال كل فرع يبدأ يومه بالخطوات نفسها: عجينة تُفرد، زعتر يُخلط، ودفعة أولى تدخل الفرن عند السادسة صباحًا."
+      ],
+      "signature": "أمجد ك.، مؤسس مناقيشو",
+      "stamp": "منذ ٢٠١٤"
+    },
+    "values": {
+      "eyebrow": "ما نؤمن به",
+      "title": "أربعة أشياء لا نتنازل عنها.",
+      "lead": "ليست شعارات على الحائط، بل خطوات نعيدها كل يوم قبل أن يفتح الفرع.",
+      "items": [
+        {
+          "number": "٠١",
+          "title": "العجينة أولًا",
+          "body": "اثنتا عشرة ساعة تخمير بطيء، بلا مسرّعات. العجينة الخفيفة هي أساس كل صنف، من الزعتر إلى الصاج."
+        },
+        {
+          "number": "٠٢",
+          "title": "زعتر يومي",
+          "body": "نطحن الزعتر ونخلطه كل صباح بكمية تكفي اليوم. ما يتبقى لا يُخزَّن للغد، لأن الرائحة هي نصف الطعم."
+        },
+        {
+          "number": "٠٣",
+          "title": "حفاوة بلا تكلّف",
+          "body": "نعرف أسماء ضيوف الحي، ونجهّز الطلب كما نحب أن يُجهَّز لنا. الخدمة جزء من الوصفة."
+        },
+        {
+          "number": "٠٤",
+          "title": "الفرن في القلب",
+          "body": "كل فرع له فرنه وحرفيّه. لا نطبخ مسبقًا ولا نعيد تسخين ما لم يكن طازجًا."
+        }
+      ]
+    },
+    "numbers": {
+      "eyebrow": "بالأرقام",
+      "title": "اثنا عشر عامًا، وأربعة أفران.",
+      "items": [
+        {
+          "value": "٤",
+          "label": "أفران في الرياض"
+        },
+        {
+          "value": "٤٥",
+          "label": "صنفًا في القائمة"
+        },
+        {
+          "value": "١٢",
+          "label": "عامًا من الخبز"
+        },
+        {
+          "value": "٢٠+",
+          "label": "صنفًا نباتيًا"
+        }
+      ]
+    },
+    "milestones": {
+      "eyebrow": "محطات",
+      "title": "كيف كبر الفرن.",
+      "items": [
+        {
+          "year": "٢٠١٤",
+          "title": "الفرن الأول",
+          "body": "فرن صغير في الياسمين، وثلاث وصفات على الحجر."
+        },
+        {
+          "year": "٢٠١٧",
+          "title": "الفرع الثاني",
+          "body": "فرع الملقا، وركن قهوة للطلبات السريعة."
+        },
+        {
+          "year": "٢٠٢١",
+          "title": "مطبخ الحلويات",
+          "body": "قسم مستقل للكنافة والبقلاوة والمعمول."
+        },
+        {
+          "year": "٢٠٢٤",
+          "title": "الفرع الرابع",
+          "body": "فرع النرجس، بحديقة صغيرة وطاولات خشبية."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "تواصل",
+      "title": "نقرأ كل رسالة.",
+      "lead": "لأسئلة الطلبات، أو طلبات المناسبات، أو ملاحظة على تجربتك، اكتب لنا. نرد خلال يوم عمل واحد، وعلى واتساب أسرع.",
+      "form": {
+        "title": "أرسل رسالة",
+        "waIntro": "رسالة من صفحة عن مناقيشو",
+        "labels": {
+          "name": "الاسم",
+          "phone": "الجوال",
+          "topic": "الموضوع",
+          "message": "الرسالة",
+          "consent": "أوافق على استخدام بياناتي للرد على هذه الرسالة فقط."
+        },
+        "placeholders": {
+          "name": "اسمك الكريم",
+          "phone": "+966 50 000 0000",
+          "message": "اكتب تفاصيل طلبك أو سؤالك"
+        },
+        "topics": [
+          "سؤال عام",
+          "طلب مناسبة",
+          "ملاحظة على تجربة",
+          "حساسية غذائية"
+        ],
+        "submit": "أرسل عبر واتساب",
+        "note": "سيُفتح واتساب برسالة جاهزة. لا يُرسل بريد إلكتروني من هذا الموقع.",
+        "requiredNote": "الحقول المعلّمة بـ * مطلوبة.",
+        "errors": {
+          "required": "هذا الحقل مطلوب.",
+          "phone": "أدخل رقم جوال صحيحًا.",
+          "minlength": "أضف تفاصيل أكثر قليلًا.",
+          "consent": "يلزم تأكيد الموافقة للمتابعة.",
+          "send": "تعذر إرسال الرسالة الآن. حاول مرة أخرى.",
+          "summary": "يرجى تصحيح الحقول المعلّمة."
+        },
+        "successTitle": "وصلت رسالتك.",
+        "successBody": "شكرًا لك. إن لم تُفتح نافذة واتساب، استخدم الرابط أدناه لإكمال المحادثة.",
+        "whatsappFallback": "فتح واتساب"
+      },
+      "direct": {
+        "title": "قنوات مباشرة",
+        "note": "واتساب أسرع للطلبات، والبريد أفضل للملفات وطلبات المناسبات الكبيرة.",
+        "mapLabel": "افتح الموقع في خرائط جوجل",
+        "mapTitle": "الفرع الرئيسي — الياسمين",
+        "mapNote": "حي الياسمين، الرياض. للاتجاهات، افتح الخريطة."
+      }
+    },
+    "faq": {
+      "eyebrow": "أسئلة سريعة",
+      "title": "قبل أن تراسلنا.",
+      "items": [
+        {
+          "question": "كم يستغرق الرد على الرسائل؟",
+          "answer": "نرد على واتساب خلال دقائق في أوقات العمل، وعلى البريد خلال يوم عمل واحد. رسائل المناسبات الكبيرة قد تحتاج يومًا إضافيًا لتأكيد التفاصيل."
+        },
+        {
+          "question": "هل يمكن تعديل طلب بعد إرساله؟",
+          "answer": "نعم، ما دام الطلب لم يدخل الفرن. راسل الفرع على واتساب بأسرع وقت وأخبره برقم الطلب."
+        },
+        {
+          "question": "هل توفّرون خيارات خالية من الغلوتين؟",
+          "answer": "لا نستطيع حاليًا ضمان خلوّ المطبخ من الغلوتين. نوضّح المكوّنات عند السؤال، وننصح دائمًا بمراجعة الفرع قبل الطلب."
+        }
+      ]
+    },
+    "manifesto": {
+      "quote": "نخبز ما نأكله، ونقدّم ما نحب أن يُقدَّم لنا.",
+      "label": "من دفتر الفرن"
+    }
+  },
+  "en": {
+    "title": "About Manaqeesho — Our story and contact",
+    "description": "The Manaqeesho story, from one oven in Al Yasmin to four ovens across Riyadh, and what we believe about dough, za'atar and hospitality. Get in touch.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Manaqeesho",
+      "description": "The story, values and contact details of the Manaqeesho bakery.",
+      "mainEntity": {
+        "@type": "Restaurant",
+        "name": "Manaqeesho",
+        "servesCuisine": "Levantine bakery",
+        "telephone": "+966500000000",
+        "email": "info@example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Riyadh",
+          "addressCountry": "SA"
+        }
+      }
+    },
+    "masthead": {
+      "eyebrow": "About Manaqeesho",
+      "title": "We started with one oven, and kept the same recipe.",
+      "lead": "From a small oven in Al Yasmin to four ovens across Riyadh. The room changed; the dough still rests overnight and the za'atar is still mixed in the morning.",
+      "chips": [
+        "Since 2014",
+        "Four ovens",
+        "Overnight dough"
+      ]
+    },
+    "story": {
+      "eyebrow": "The story",
+      "title": "An oven that began with a simple need: bread worth the neighbourhood.",
+      "image": {
+        "src": "/visuals/story-oven.svg",
+        "alt": "A stone oven lit with a warm fire and wooden shelves of manakish",
+        "width": 900,
+        "height": 700
+      },
+      "paragraphs": [
+        "In the summer of 2014 we opened a small oven in Al Yasmin with three recipes: za'atar, cheese and meat. There was no long menu, only a stone oven, a wooden table and a smell that reached the street before the door opened.",
+        "The first year taught us that success is not the number of items but the consistency of the flavour. So we fixed the dough on a slow ferment, and began grinding and mixing the za'atar every morning instead of relying on a ready blend.",
+        "Today there are four ovens in Riyadh and a separate sweets kitchen. Still, every branch starts the day the same way: dough rolled, za'atar mixed, and the first batch in the oven at six."
+      ],
+      "signature": "Amjad K., founder of Manaqeesho",
+      "stamp": "Since 2014"
+    },
+    "values": {
+      "eyebrow": "What we believe",
+      "title": "Four things we do not trade.",
+      "lead": "Not slogans on a wall, but steps we repeat every day before the branch opens.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Dough first",
+          "body": "Twelve hours of slow fermentation, no shortcuts. Light dough is the base of every item, from za'atar to saj."
+        },
+        {
+          "number": "02",
+          "title": "Daily za'atar",
+          "body": "We grind and mix the za'atar every morning in the quantity we need for the day. What is left is not kept for tomorrow, because aroma is half the flavour."
+        },
+        {
+          "number": "03",
+          "title": "Generosity, without fuss",
+          "body": "We know the names of the neighbourhood guests, and we prepare an order the way we would like ours prepared. Service is part of the recipe."
+        },
+        {
+          "number": "04",
+          "title": "The oven at the centre",
+          "body": "Every branch has its own oven and its own baker. We do not pre-cook, and we do not reheat what is not fresh."
+        }
+      ]
+    },
+    "numbers": {
+      "eyebrow": "In numbers",
+      "title": "Twelve years, four ovens.",
+      "items": [
+        {
+          "value": "4",
+          "label": "ovens in Riyadh"
+        },
+        {
+          "value": "45",
+          "label": "items on the menu"
+        },
+        {
+          "value": "12",
+          "label": "years of baking"
+        },
+        {
+          "value": "20+",
+          "label": "vegetarian items"
+        }
+      ]
+    },
+    "milestones": {
+      "eyebrow": "Milestones",
+      "title": "How the oven grew.",
+      "items": [
+        {
+          "year": "2014",
+          "title": "The first oven",
+          "body": "A small oven in Al Yasmin, and three recipes on stone."
+        },
+        {
+          "year": "2017",
+          "title": "The second branch",
+          "body": "Al Malqa, with a coffee corner for quick orders."
+        },
+        {
+          "year": "2021",
+          "title": "The sweets kitchen",
+          "body": "A separate room for kunafa, baklava and maamoul."
+        },
+        {
+          "year": "2024",
+          "title": "The fourth branch",
+          "body": "Al Narjis, with a small garden and wooden tables."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "We read every message.",
+      "lead": "For order questions, gathering requests or a note about your visit, write to us. We reply within one working day, and faster on WhatsApp.",
+      "form": {
+        "title": "Send a message",
+        "waIntro": "Message from the Manaqeesho about page",
+        "labels": {
+          "name": "Name",
+          "phone": "Mobile",
+          "topic": "Topic",
+          "message": "Message",
+          "consent": "I agree to my details being used to reply to this message only."
+        },
+        "placeholders": {
+          "name": "Your name",
+          "phone": "+966 50 000 0000",
+          "message": "Tell us about your order or question"
+        },
+        "topics": [
+          "General question",
+          "Gathering order",
+          "Feedback on a visit",
+          "Food allergy"
+        ],
+        "submit": "Send via WhatsApp",
+        "note": "WhatsApp opens with a prepared message. This site does not send email.",
+        "requiredNote": "Fields marked * are required.",
+        "errors": {
+          "required": "This field is required.",
+          "phone": "Enter a valid mobile number.",
+          "minlength": "Please add a little more detail.",
+          "consent": "Please confirm your consent to continue.",
+          "send": "The message could not be sent. Please try again.",
+          "summary": "Please correct the highlighted fields."
+        },
+        "successTitle": "Your message is on its way.",
+        "successBody": "Thank you. If WhatsApp did not open, use the link below to finish the conversation.",
+        "whatsappFallback": "Open WhatsApp"
+      },
+      "direct": {
+        "title": "Direct channels",
+        "note": "WhatsApp is fastest for orders; email is better for files and larger gathering requests.",
+        "mapLabel": "Open the location in Google Maps",
+        "mapTitle": "Main branch — Al Yasmin",
+        "mapNote": "Al Yasmin District, Riyadh. Open the map for directions."
+      }
+    },
+    "faq": {
+      "eyebrow": "Quick questions",
+      "title": "Before you write.",
+      "items": [
+        {
+          "question": "How long does a reply take?",
+          "answer": "We reply on WhatsApp within minutes during opening hours, and by email within one working day. Larger gathering requests may take an extra day to confirm the details."
+        },
+        {
+          "question": "Can I change an order after sending it?",
+          "answer": "Yes, as long as it has not gone into the oven. Message the branch on WhatsApp as soon as possible with your order reference."
+        },
+        {
+          "question": "Do you offer gluten-free options?",
+          "answer": "We cannot currently guarantee a gluten-free kitchen. We explain the ingredients when asked, and always recommend checking with the branch before ordering."
+        }
+      ]
+    },
+    "manifesto": {
+      "quote": "We bake what we eat, and serve what we would like to be served.",
+      "label": "From the oven notebook"
+    }
+  }
+}

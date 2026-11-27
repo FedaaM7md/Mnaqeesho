@@ -1,0 +1,649 @@
+{
+  "badges": {
+    "best": { "ar": "الأكثر طلبًا", "en": "Best seller" },
+    "new": { "ar": "جديد", "en": "New" },
+    "spicy": { "ar": "حار", "en": "Spicy" },
+    "veg": { "ar": "نباتي", "en": "Vegetarian" }
+  },
+  "featured": ["zaatar", "cheese-akkawi", "meat-pine", "kunafa"],
+  "categories": [
+    {
+      "id": "manakish",
+      "name": { "ar": "مناقيش", "en": "Manakish" },
+      "note": {
+        "ar": "عجينة تُترك اثنتي عشرة ساعة، ثم تُخبز على الحجر.",
+        "en": "Dough rested for twelve hours, then baked on stone."
+      },
+      "icon": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"9.5\" cy=\"10\" r=\".9\" fill=\"currentColor\"/><circle cx=\"14.2\" cy=\"9.2\" r=\".9\" fill=\"currentColor\"/><circle cx=\"12.4\" cy=\"14.2\" r=\".9\" fill=\"currentColor\"/>",
+      "items": [
+        {
+          "id": "zaatar",
+          "name": { "ar": "منقوشة زعتر بلدي", "en": "Za'atar Manakish" },
+          "desc": {
+            "ar": "زعتر بلدي مطحون مع السمسم وزيت زيتون عصري، على عجينة رقيقة وساخنة.",
+            "en": "Stone-ground za'atar with sesame and fresh olive oil on a thin, hot dough."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 12 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 18 }
+          ],
+          "badges": ["best", "veg"],
+          "art": { "kind": "manakish", "tone": "zaatar" }
+        },
+        {
+          "id": "cheese-akkawi",
+          "name": { "ar": "منقوشة جبنة عكاوي", "en": "Akkawi Cheese Manakish" },
+          "desc": {
+            "ar": "جبنة عكاوي طازجة تُذاب على دفعتين، مع لمسة حبة البركة.",
+            "en": "Fresh Akkawi cheese melted in two stages with a touch of nigella."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 15 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 22 }
+          ],
+          "badges": ["best", "veg"],
+          "art": { "kind": "manakish", "tone": "cheese" }
+        },
+        {
+          "id": "mixed",
+          "name": { "ar": "منقوشة نصف زعتر ونصف جبنة", "en": "Half Za'atar, Half Cheese" },
+          "desc": {
+            "ar": "النصفان اللذان لا يخطئان: زعتر بلدي في جهة، وجبنة عكاوي في الجهة الأخرى.",
+            "en": "The two halves that never miss: local za'atar on one side, Akkawi cheese on the other."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 16 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 23 }
+          ],
+          "badges": ["best"],
+          "art": { "kind": "manakish", "tone": "mixed" }
+        },
+        {
+          "id": "meat-pine",
+          "name": { "ar": "منقوشة لحمة بالصنوبر", "en": "Minced Meat & Pine Nuts" },
+          "desc": {
+            "ar": "لحم بقري مفروم مع بصل وصنوبر محمّص وبهارات مناقيشو الخاصة.",
+            "en": "Minced beef with onion, toasted pine nuts and the house spice blend."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 22 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 30 }
+          ],
+          "badges": ["best"],
+          "art": { "kind": "manakish", "tone": "meat" }
+        },
+        {
+          "id": "labneh",
+          "name": { "ar": "منقوشة لبنة بالنعناع", "en": "Labneh & Mint Manakish" },
+          "desc": {
+            "ar": "لبنة مخفوقة، زيت زيتون، نعناع مجفف وسمسم محمّص.",
+            "en": "Whipped labneh, olive oil, dried mint and toasted sesame."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 14 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 20 }
+          ],
+          "badges": ["veg", "new"],
+          "art": { "kind": "manakish", "tone": "labneh" }
+        },
+        {
+          "id": "spinach-manakish",
+          "name": { "ar": "منقوشة سبانخ وبصل", "en": "Spinach & Onion Manakish" },
+          "desc": {
+            "ar": "سبانخ طازجة مع بصل وسمّاق وعصير ليمون، بلا زيت زائد.",
+            "en": "Fresh spinach with onion, sumac and lemon juice, without excess oil."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 14 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 20 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "manakish", "tone": "spinach" }
+        },
+        {
+          "id": "muhammara",
+          "name": { "ar": "منقوشة محمرة بالجوز", "en": "Muhammara & Walnut Manakish" },
+          "desc": {
+            "ar": "فليفلة حمراء مشوية مع جوز ودبس رمان، حارة بلطف.",
+            "en": "Roasted red pepper with walnut and pomegranate molasses, gently hot."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 16 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 23 }
+          ],
+          "badges": ["spicy", "veg"],
+          "art": { "kind": "manakish", "tone": "muhammara" }
+        },
+        {
+          "id": "sujuk",
+          "name": { "ar": "منقوشة سجق حلبي", "en": "Aleppo Sujuk Manakish" },
+          "desc": {
+            "ar": "سجق حلبي متبّل مع موزاريلا وصبر أخضر، يخرج من الفرن ساخنًا.",
+            "en": "Spiced Aleppo sujuk with mozzarella and spring onion, straight from the oven."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 18 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 25 }
+          ],
+          "badges": ["spicy"],
+          "art": { "kind": "manakish", "tone": "sujuk" }
+        },
+        {
+          "id": "chicken-manakish",
+          "name": { "ar": "منقوشة دجاج بالثوم", "en": "Garlic Chicken Manakish" },
+          "desc": {
+            "ar": "دجاج متبّل بالثوم والزعتر على قاعدة كريمة خفيفة.",
+            "en": "Garlic and thyme marinated chicken on a light cream base."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 19 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 26 }
+          ],
+          "badges": ["new"],
+          "art": { "kind": "manakish", "tone": "chicken" }
+        }
+      ]
+    },
+    {
+      "id": "fatayer",
+      "name": { "ar": "فطائر", "en": "Fatayer" },
+      "note": {
+        "ar": "قطع صغيرة بحشوات البيت، تُخبز عند الطلب.",
+        "en": "Small pastries with house fillings, baked to order."
+      },
+      "icon": "<path d=\"m12 4 8 15H4L12 4Z\"/><path d=\"M8 12h8\"/>",
+      "items": [
+        {
+          "id": "fatayer-spinach",
+          "name": { "ar": "فطائر سبانخ", "en": "Spinach Fatayer" },
+          "desc": {
+            "ar": "سبانخ وبصل وسمّاق في عجينة مثلثة رقيقة.",
+            "en": "Spinach, onion and sumac in a thin triangular pastry."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 12 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 22 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "fatayer", "tone": "spinach" }
+        },
+        {
+          "id": "fatayer-cheese",
+          "name": { "ar": "فطائر جبنة", "en": "Cheese Fatayer" },
+          "desc": {
+            "ar": "خليط من العكاوي والموزاريلا مع حبة البركة.",
+            "en": "A mix of Akkawi and mozzarella with nigella seeds."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 13 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 24 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "fatayer", "tone": "cheese" }
+        },
+        {
+          "id": "fatayer-meat",
+          "name": { "ar": "فطائر لحمة", "en": "Meat Fatayer" },
+          "desc": {
+            "ar": "لحم مفروم مع بصل وصنوبر وعصير ليمون خفيف.",
+            "en": "Minced meat with onion, pine nuts and a little lemon juice."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 14 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 26 }
+          ],
+          "art": { "kind": "fatayer", "tone": "meat" }
+        },
+        {
+          "id": "fatayer-zaatar",
+          "name": { "ar": "فطائر زعتر وبصل", "en": "Za'atar & Onion Fatayer" },
+          "desc": {
+            "ar": "زعتر بلدي مع بصل مفروم وزيت زيتون.",
+            "en": "Local za'atar with chopped onion and olive oil."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 11 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 21 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "fatayer", "tone": "zaatar" }
+        },
+        {
+          "id": "fatayer-potato",
+          "name": { "ar": "فطائر بطاطا", "en": "Potato Fatayer" },
+          "desc": {
+            "ar": "بطاطا مهروسة مع بصل وفلفل أسود، مريحة وخفيفة.",
+            "en": "Mashed potato with onion and black pepper, soft and light."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 11 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 21 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "fatayer", "tone": "potato" }
+        },
+        {
+          "id": "fatayer-pumpkin",
+          "name": { "ar": "فطائر قرع", "en": "Pumpkin Fatayer" },
+          "desc": {
+            "ar": "قرع مشوي مع بصل وسمّاق، حلو وحامض في قطعة واحدة.",
+            "en": "Roasted pumpkin with onion and sumac, sweet and tart in one bite."
+          },
+          "sizes": [
+            { "code": "p3", "label": { "ar": "٣ قطع", "en": "3 pieces" }, "price": 12 },
+            { "code": "p6", "label": { "ar": "٦ قطع", "en": "6 pieces" }, "price": 22 }
+          ],
+          "badges": ["veg", "new"],
+          "art": { "kind": "fatayer", "tone": "pumpkin" }
+        }
+      ]
+    },
+    {
+      "id": "saj",
+      "name": { "ar": "صاج", "en": "Saj" },
+      "note": {
+        "ar": "رقيقة على الصاج الساخن، تُلفّ أمامك.",
+        "en": "Thin bread on the hot saj, rolled in front of you."
+      },
+      "icon": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M6 12h12M9 8.5c1.5 1 4.5 1 6 0\"/>",
+      "items": [
+        {
+          "id": "saj-chicken",
+          "name": { "ar": "صاج دجاج", "en": "Chicken Saj" },
+          "desc": {
+            "ar": "دجاج مشوي مع ثوم وكريمي خفيف وخيار مخلل.",
+            "en": "Grilled chicken with garlic, a light cream and pickled cucumber."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 18 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 26 }
+          ],
+          "badges": ["best"],
+          "art": { "kind": "saj", "tone": "chicken" }
+        },
+        {
+          "id": "saj-cheese-zaatar",
+          "name": { "ar": "صاج جبنة وزعتر", "en": "Cheese & Za'atar Saj" },
+          "desc": {
+            "ar": "جبنة عكاوي وزعتر بلدي، يُلفّ ساخنًا.",
+            "en": "Akkawi cheese and local za'atar, rolled hot."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 16 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 23 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "saj", "tone": "cheese" }
+        },
+        {
+          "id": "saj-meat",
+          "name": { "ar": "صاج لحمة", "en": "Meat Saj" },
+          "desc": {
+            "ar": "لحم مفروم مع طحينة وبقدونس وطماطم.",
+            "en": "Minced meat with tahini, parsley and tomato."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 20 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 28 }
+          ],
+          "art": { "kind": "saj", "tone": "meat" }
+        },
+        {
+          "id": "saj-halloumi",
+          "name": { "ar": "صاج حلوم مشوي", "en": "Grilled Halloumi Saj" },
+          "desc": {
+            "ar": "حلوم مشوي مع طماطم ونعناع وزيت زيتون.",
+            "en": "Grilled halloumi with tomato, mint and olive oil."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 18 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 25 }
+          ],
+          "badges": ["veg"],
+          "art": { "kind": "saj", "tone": "halloumi" }
+        },
+        {
+          "id": "saj-honey",
+          "name": { "ar": "صاج عسل وجبنة", "en": "Honey & Cheese Saj" },
+          "desc": {
+            "ar": "جبنة طازجة مع عسل جبلي ولوز محمّص، للحلو بعد المالح.",
+            "en": "Fresh cheese with mountain honey and toasted almond, sweet after savoury."
+          },
+          "sizes": [
+            { "code": "m", "label": { "ar": "وسط", "en": "Medium" }, "price": 17 },
+            { "code": "l", "label": { "ar": "كبير", "en": "Large" }, "price": 24 }
+          ],
+          "badges": ["veg", "new"],
+          "art": { "kind": "saj", "tone": "honey" }
+        }
+      ]
+    },
+    {
+      "id": "sweet-pastry",
+      "name": { "ar": "معجنات حلوة", "en": "Sweet Pastries" },
+      "note": {
+        "ar": "من الفرن صباحًا، مع القهوة أو بعد الغداء.",
+        "en": "From the oven each morning, with coffee or after lunch."
+      },
+      "icon": "<path d=\"M5 9h14l-2 4H7L5 9Z\"/><path d=\"M7 13v6h10v-6M9 16h6\"/>",
+      "items": [
+        {
+          "id": "znoud",
+          "name": { "ar": "زنود الست", "en": "Znoud El Sit" },
+          "desc": {
+            "ar": "رقائق مقرمشة محشوة بالقشطة، تُغمّس بالقطر عند الطلب.",
+            "en": "Crisp layers filled with ashta, dipped in syrup to order."
+          },
+          "price": 18,
+          "badges": ["best"],
+          "art": { "kind": "pastry", "tone": "znoud" }
+        },
+        {
+          "id": "date-braid",
+          "name": { "ar": "معجنات التمر المضفّرة", "en": "Date Braid" },
+          "desc": {
+            "ar": "أربع قطع مضفّرة بحشوة تمر سكري وسمسم.",
+            "en": "Four braided pastries filled with Sukkari dates and sesame."
+          },
+          "price": 14,
+          "art": { "kind": "pastry", "tone": "date" }
+        },
+        {
+          "id": "chocolate-croissant",
+          "name": { "ar": "كرواسان الشوكولاتة", "en": "Chocolate Croissant" },
+          "desc": {
+            "ar": "طبقات زبدة مع شوكولاتة داكنة، تُخبز حتى تصبح ذهبية.",
+            "en": "Butter layers with dark chocolate, baked until golden."
+          },
+          "price": 12,
+          "badges": ["new"],
+          "art": { "kind": "pastry", "tone": "chocolate" }
+        },
+        {
+          "id": "cinnamon-roll",
+          "name": { "ar": "لفافة القرفة", "en": "Cinnamon Roll" },
+          "desc": {
+            "ar": "قرفة وعسل وسكر ناعم على عجينة طرية.",
+            "en": "Cinnamon, honey and soft sugar on a tender dough."
+          },
+          "price": 13,
+          "art": { "kind": "pastry", "tone": "cinnamon" }
+        }
+      ]
+    },
+    {
+      "id": "oriental-sweets",
+      "name": { "ar": "حلويات شرقية", "en": "Oriental Sweets" },
+      "note": {
+        "ar": "تُقطّع طازجة، وتُغلّف هدية إن رغبت.",
+        "en": "Cut fresh, and gift-wrapped on request."
+      },
+      "icon": "<path d=\"m12 3 8 5-8 5-8-5 8-5Z\"/><path d=\"m4 13 8 5 8-5\"/>",
+      "items": [
+        {
+          "id": "kunafa",
+          "name": { "ar": "كنافة نابلسية", "en": "Nabulsi Kunafa" },
+          "desc": {
+            "ar": "شعيرات كنافة ذهبية فوق جبنة عكاوي، تُقدّم ساخنة بالقطر والفستق.",
+            "en": "Golden kunafa threads over Akkawi cheese, served hot with syrup and pistachio."
+          },
+          "price": 22,
+          "badges": ["best"],
+          "art": { "kind": "oriental", "tone": "kunafa" }
+        },
+        {
+          "id": "baklava",
+          "name": { "ar": "بقلاوة بالفستق", "en": "Pistachio Baklava" },
+          "desc": {
+            "ar": "ست قطع رقيقة الحلقات، محشوة بالفستق الحلبي.",
+            "en": "Six fine layers filled with Aleppo pistachio."
+          },
+          "price": 26,
+          "art": { "kind": "oriental", "tone": "baklava" }
+        },
+        {
+          "id": "maamoul",
+          "name": { "ar": "معمول بالتمر", "en": "Date Maamoul" },
+          "desc": {
+            "ar": "ست قطع معمول بقوالب خشبية وحشوة تمر ناعمة.",
+            "en": "Six maamoul pressed in wooden moulds with a smooth date filling."
+          },
+          "price": 18,
+          "badges": ["veg"],
+          "art": { "kind": "oriental", "tone": "maamoul" }
+        },
+        {
+          "id": "basbousa",
+          "name": { "ar": "بسبوسة باللوز", "en": "Almond Basbousa" },
+          "desc": {
+            "ar": "سمولينا مشبّعة بالقطر مع لوز محمّص على الوجه.",
+            "en": "Semolina soaked in syrup with toasted almond on top."
+          },
+          "price": 14,
+          "badges": ["veg"],
+          "art": { "kind": "oriental", "tone": "basbousa" }
+        },
+        {
+          "id": "halawet",
+          "name": { "ar": "حلاوة الجبن", "en": "Halawet El Jibn" },
+          "desc": {
+            "ar": "لفائف جبن حلوة بالقشطة والفستق، باردة وطازجة.",
+            "en": "Sweet cheese rolls with ashta and pistachio, served cold and fresh."
+          },
+          "price": 20,
+          "badges": ["new"],
+          "art": { "kind": "oriental", "tone": "halawet" }
+        }
+      ]
+    },
+    {
+      "id": "mezze",
+      "name": { "ar": "مقبلات", "en": "Mezze" },
+      "note": {
+        "ar": "أطباق صغيرة للمشاركة قبل المناقيش.",
+        "en": "Small plates to share before the manakish."
+      },
+      "icon": "<path d=\"M4 11h16a8 8 0 0 1-16 0Z\"/><path d=\"M8 7c0-1.5 1-2 1-3M12 7c0-1.5 1-2 1-3\"/>",
+      "items": [
+        {
+          "id": "hummus",
+          "name": { "ar": "حمص بالطحينة", "en": "Hummus & Tahini" },
+          "desc": {
+            "ar": "حمص مخفوق مع طحينة وليمون وزيت زيتون، ويُقدّم مع خبز الفرن.",
+            "en": "Whipped chickpeas with tahini, lemon and olive oil, served with oven bread."
+          },
+          "price": 14,
+          "badges": ["veg", "best"],
+          "art": { "kind": "mezze", "tone": "hummus" }
+        },
+        {
+          "id": "mutabbal",
+          "name": { "ar": "متبل باذنجان", "en": "Smoked Aubergine Mutabbal" },
+          "desc": {
+            "ar": "باذنجان مشوي على اللهب مع طحينة ولبن ونعناع.",
+            "en": "Flame-roasted aubergine with tahini, yoghurt and mint."
+          },
+          "price": 14,
+          "badges": ["veg"],
+          "art": { "kind": "mezze", "tone": "mutabbal" }
+        },
+        {
+          "id": "tabbouleh",
+          "name": { "ar": "تبولة", "en": "Tabbouleh" },
+          "desc": {
+            "ar": "بقدونس وبرغل وطماطم وليمون، خفيفة ومنعشة.",
+            "en": "Parsley, bulgur, tomato and lemon, light and refreshing."
+          },
+          "price": 13,
+          "badges": ["veg"],
+          "art": { "kind": "mezze", "tone": "tabbouleh" }
+        },
+        {
+          "id": "fattoush",
+          "name": { "ar": "فتوش", "en": "Fattoush" },
+          "desc": {
+            "ar": "خضار موسمية مع خبز محمّص ودبس رمان وسمّاق.",
+            "en": "Seasonal greens with toasted bread, pomegranate molasses and sumac."
+          },
+          "price": 14,
+          "badges": ["veg"],
+          "art": { "kind": "mezze", "tone": "fattoush" }
+        },
+        {
+          "id": "labneh-plate",
+          "name": { "ar": "لبنة بالزعتر", "en": "Labneh with Za'atar" },
+          "desc": {
+            "ar": "لبنة كثيفة مع زعتر بلدي وزيت زيتون وخيار.",
+            "en": "Thick labneh with local za'atar, olive oil and cucumber."
+          },
+          "price": 12,
+          "badges": ["veg"],
+          "art": { "kind": "mezze", "tone": "labneh" }
+        },
+        {
+          "id": "pickles",
+          "name": { "ar": "مخللات البيت", "en": "House Pickles" },
+          "desc": {
+            "ar": "خيار ولفت وجزر مخلل على طريقة البيت.",
+            "en": "Cucumber, turnip and carrot pickled the house way."
+          },
+          "price": 8,
+          "badges": ["veg"],
+          "art": { "kind": "mezze", "tone": "pickles" }
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "name": { "ar": "مشروبات ساخنة", "en": "Hot Drinks" },
+      "note": {
+        "ar": "من الدلة إلى الكوب، تُحضَّر على الطلب.",
+        "en": "From the dallah to the cup, made to order."
+      },
+      "icon": "<path d=\"M6 8h11v6a5 5 0 0 1-11 0V8Z\"/><path d=\"M17 9h2a2 2 0 0 1 0 4h-2M8 4c0-1 1-1.5 1-2M12 4c0-1 1-1.5 1-2\"/>",
+      "items": [
+        {
+          "id": "arabic-coffee",
+          "name": { "ar": "قهوة عربية", "en": "Arabic Coffee" },
+          "desc": {
+            "ar": "قهوة بالهيل تُقدّم في فناجين صغيرة، مع تمر.",
+            "en": "Cardamom coffee served in small cups with dates."
+          },
+          "price": 8,
+          "badges": ["veg"],
+          "art": { "kind": "hot", "tone": "coffee" }
+        },
+        {
+          "id": "mint-tea",
+          "name": { "ar": "شاي بالنعناع", "en": "Mint Tea" },
+          "desc": {
+            "ar": "شاي أسود مع نعناع طازج وسكر جانبي.",
+            "en": "Black tea with fresh mint and sugar on the side."
+          },
+          "price": 7,
+          "badges": ["veg"],
+          "art": { "kind": "hot", "tone": "tea" }
+        },
+        {
+          "id": "espresso",
+          "name": { "ar": "إسبريسو", "en": "Espresso" },
+          "desc": {
+            "ar": "تحميص متوسط، قوام كثيف ونهاية كاكاو.",
+            "en": "Medium roast with a dense body and a cocoa finish."
+          },
+          "price": 9,
+          "badges": ["veg"],
+          "art": { "kind": "hot", "tone": "espresso" }
+        },
+        {
+          "id": "cardamom-latte",
+          "name": { "ar": "لاتيه بالهيل", "en": "Cardamom Latte" },
+          "desc": {
+            "ar": "إسبريسو مع حليب مخملي وهيل مطحون.",
+            "en": "Espresso with velvety milk and ground cardamom."
+          },
+          "price": 14,
+          "badges": ["veg", "new"],
+          "art": { "kind": "hot", "tone": "latte" }
+        },
+        {
+          "id": "sahlab",
+          "name": { "ar": "سحلب بالقرفة", "en": "Sahlab with Cinnamon" },
+          "desc": {
+            "ar": "مشروب حليب ساخن بالقشطة والقرفة والفستق.",
+            "en": "Warm milk drink with ashta, cinnamon and pistachio."
+          },
+          "price": 12,
+          "badges": ["veg"],
+          "art": { "kind": "hot", "tone": "sahlab" }
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "name": { "ar": "مشروبات باردة", "en": "Cold Drinks" },
+      "note": {
+        "ar": "منعشة، تُحضَّر عند الطلب بلا سكر مضاف.",
+        "en": "Refreshing, made to order with no added sugar."
+      },
+      "icon": "<path d=\"M8 4h8l-1 16H9L8 4Z\"/><path d=\"m13 6 3-3M9 14h6\"/>",
+      "items": [
+        {
+          "id": "lemonade-mint",
+          "name": { "ar": "ليمون بالنعناع", "en": "Mint Lemonade" },
+          "desc": {
+            "ar": "ليمون طازج مع نعناع وثلج مجروش.",
+            "en": "Fresh lemon with mint and crushed ice."
+          },
+          "price": 12,
+          "badges": ["veg"],
+          "art": { "kind": "cold", "tone": "lemon" }
+        },
+        {
+          "id": "ayran",
+          "name": { "ar": "عيران", "en": "Ayran" },
+          "desc": {
+            "ar": "لبن مخفوق بارد مع ملح خفيف ونعناع.",
+            "en": "Chilled whisked yoghurt with a little salt and mint."
+          },
+          "price": 8,
+          "badges": ["veg"],
+          "art": { "kind": "cold", "tone": "ayran" }
+        },
+        {
+          "id": "pomegranate",
+          "name": { "ar": "عصير رمان", "en": "Pomegranate Juice" },
+          "desc": {
+            "ar": "رمان طازج معصور، بلا سكر مضاف.",
+            "en": "Freshly pressed pomegranate, no added sugar."
+          },
+          "price": 14,
+          "badges": ["veg"],
+          "art": { "kind": "cold", "tone": "pomegranate" }
+        },
+        {
+          "id": "iced-coffee",
+          "name": { "ar": "قهوة مثلجة", "en": "Iced Coffee" },
+          "desc": {
+            "ar": "إسبريسو بارد مع حليب وثلج، خفيف الحلاوة.",
+            "en": "Cold espresso with milk and ice, lightly sweet."
+          },
+          "price": 15,
+          "badges": ["veg"],
+          "art": { "kind": "cold", "tone": "coffee" }
+        },
+        {
+          "id": "sparkling-zaatar",
+          "name": { "ar": "ليموناضة فوارة بالزعتر", "en": "Sparkling Za'atar Lemonade" },
+          "desc": {
+            "ar": "ليمون فوار مع ماء الزهر ورشة زعتر.",
+            "en": "Sparkling lemon with orange blossom and a pinch of za'atar."
+          },
+          "price": 13,
+          "badges": ["veg", "new"],
+          "art": { "kind": "cold", "tone": "herbal" }
+        }
+      ]
+    }
+  ]
+}

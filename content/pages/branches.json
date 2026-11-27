@@ -1,0 +1,344 @@
+{
+  "key": "branches",
+  "path": "/branches/",
+  "template": "branches",
+  "order": 3,
+  "ar": {
+    "title": "الفروع — مناقيشو",
+    "description": "أربعة فروع لمناقيشو في الرياض: الياسمين والملقا والنرجس وحطين. ساعات العمل، الخريطة، الهاتف، وواتساب كل فرع.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "فروع مناقيشو",
+      "description": "أربعة فروع لمناقيشو في الرياض.",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Restaurant",
+            "name": "مناقيشو — فرع الياسمين",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "الرياض",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.83,
+              "longitude": 46.64
+            },
+            "openingHours": "Su-Th 06:00-24:00, Fr-Sa 06:30-01:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Restaurant",
+            "name": "مناقيشو — فرع الملقا",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "الرياض",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.79,
+              "longitude": 46.61
+            },
+            "openingHours": "Su-Th 07:00-24:00, Fr-Sa 07:00-01:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Restaurant",
+            "name": "مناقيشو — فرع النرجس",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "الرياض",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.85,
+              "longitude": 46.68
+            },
+            "openingHours": "Su-Th 06:00-23:30, Fr-Sa 06:30-00:30"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Restaurant",
+            "name": "مناقيشو — فرع حطين",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "الرياض",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.77,
+              "longitude": 46.6
+            },
+            "openingHours": "Su-Th 07:00-24:00, Fr-Sa 08:00-01:00"
+          }
+        }
+      ]
+    },
+    "masthead": {
+      "eyebrow": "فروعنا",
+      "title": "أربعة أفران، ورائحة واحدة.",
+      "lead": "اختر الفرع الأقرب إليك. كل فرع يخبز القائمة نفسها، بعجينة تُترك ليلًا وزعتر يُخلط صباحًا، ويقدّم جلسة مختلفة قليلًا.",
+      "note": "الأوقات بتوقيت الرياض، وقد تتغير في الأعياد والمناسبات."
+    },
+    "summary": {
+      "label": "حالة الفروع الآن",
+      "countTemplate": "{n} من الفروع مفتوحة الآن",
+      "oneOpen": "فرع واحد مفتوح الآن",
+      "allClosed": "كل الفروع مغلقة الآن",
+      "closedNote": "يمكنك إرسال طلبك الآن، وسيُجهَّز مع أول دفعة.",
+      "checking": "جارٍ التحقق من أوقات الفروع…"
+    },
+    "card": {
+      "mapAria": "خريطة توضيحية لموقع الفرع",
+      "openNow": "مفتوح الآن",
+      "closedNow": "مغلق الآن",
+      "today": "اليوم",
+      "todayHours": "ساعات اليوم",
+      "allHours": "ساعات الأسبوع",
+      "directions": "الاتجاهات",
+      "call": "اتصل بالفرع",
+      "whatsapp": "واتساب الفرع",
+      "highlights": "في هذا الفرع"
+    },
+    "delivery": {
+      "eyebrow": "قبل أن تزور",
+      "title": "توصيل قريب، واستلام سريع.",
+      "body": "اطلب من أي فرع، أو اختر التوصيل داخل الرياض. نجهّز الطلب ساخنًا ونغلّفه ليصل كما خرج من الفرن.",
+      "items": [
+        {
+          "title": "توصيل داخل الرياض",
+          "body": "متاح عبر تطبيقات التوصيل وواتساب الفرع. الرسوم والوقت يؤكدهما الفرع عند الطلب.",
+          "number": "٠١"
+        },
+        {
+          "title": "استلام من الفرع",
+          "body": "اطلب مسبقًا عبر واتساب، وسنجهّز طلبك على الوقت الذي تختاره.",
+          "number": "٠٢"
+        },
+        {
+          "title": "طلبات المناسبات",
+          "body": "صواني مناقيش وفطائر وحلويات للمناسبات، تُطلب قبل ٢٤ ساعة على الأقل.",
+          "number": "٠٣"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "أسئلة متكررة",
+      "title": "قبل الطلب أو الزيارة.",
+      "items": [
+        {
+          "question": "هل القائمة نفسها في كل الفروع؟",
+          "answer": "نعم، القائمة الأساسية واحدة في الفروع الأربعة. قد يختلف صنف موسمي واحد بين فرع وآخر، ويظهر ذلك في القائمة عند الطلب."
+        },
+        {
+          "question": "هل يمكنني الطلب مسبقًا؟",
+          "answer": "نعم. أرسل طلبك على واتساب الفرع وحدّد وقت الاستلام. نجهّزه قبل موعدك بعشر دقائق ليبقى ساخنًا."
+        },
+        {
+          "question": "هل تتوفر خيارات نباتية؟",
+          "answer": "أكثر من عشرين صنفًا نباتيًا، بينها الزعتر والجبنة والسبانخ والمحمرة والمقبلات. تُعلَّم الأصناف النباتية بشارة واضحة في القائمة."
+        },
+        {
+          "question": "هل تستقبلون طلبات المناسبات الكبيرة؟",
+          "answer": "نعم، لصواني المناقيش والفطائر والحلويات. نطلب طلبًا مسبقًا قبل ٢٤ ساعة، وقد نطلب وقتًا أطول للمناسبات التي تزيد على خمسين ضيفًا."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "الفرع الأقرب",
+      "title": "زورونا، أو اطلبوا إلى بابكم.",
+      "lead": "لأي سؤال عن الطريق أو الطلب، راسلوا الفرع على واتساب. نرد خلال دقائق في أوقات العمل.",
+      "primary": "راسلنا على واتساب"
+    }
+  },
+  "en": {
+    "title": "Branches — Manaqeesho",
+    "description": "Four Manaqeesho branches across Riyadh: Al Yasmin, Al Malqa, Al Narjis and Hittin. Opening hours, map, phone and WhatsApp for each branch.",
+    "ogType": "website",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Manaqeesho branches",
+      "description": "Four Manaqeesho branches across Riyadh.",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Restaurant",
+            "name": "Manaqeesho — Al Yasmin",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Riyadh",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.83,
+              "longitude": 46.64
+            },
+            "openingHours": "Su-Th 06:00-24:00, Fr-Sa 06:30-01:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Restaurant",
+            "name": "Manaqeesho — Al Malqa",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Riyadh",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.79,
+              "longitude": 46.61
+            },
+            "openingHours": "Su-Th 07:00-24:00, Fr-Sa 07:00-01:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Restaurant",
+            "name": "Manaqeesho — Al Narjis",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Riyadh",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.85,
+              "longitude": 46.68
+            },
+            "openingHours": "Su-Th 06:00-23:30, Fr-Sa 06:30-00:30"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Restaurant",
+            "name": "Manaqeesho — Hittin",
+            "telephone": "+966500000000",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Riyadh",
+              "addressCountry": "SA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 24.77,
+              "longitude": 46.6
+            },
+            "openingHours": "Su-Th 07:00-24:00, Fr-Sa 08:00-01:00"
+          }
+        }
+      ]
+    },
+    "masthead": {
+      "eyebrow": "Our branches",
+      "title": "Four ovens, one aroma.",
+      "lead": "Pick the branch nearest you. Every branch bakes the same menu, with dough rested overnight and za'atar mixed in the morning, and each has a slightly different room.",
+      "note": "Times are Riyadh time and may change on holidays."
+    },
+    "summary": {
+      "label": "Branch status now",
+      "countTemplate": "{n} branches open now",
+      "oneOpen": "One branch open now",
+      "allClosed": "All branches are closed now",
+      "closedNote": "You can send your order now; it will be prepared with the first batch.",
+      "checking": "Checking branch hours…"
+    },
+    "card": {
+      "mapAria": "Illustrated map of the branch location",
+      "openNow": "Open now",
+      "closedNow": "Closed now",
+      "today": "Today",
+      "todayHours": "Today's hours",
+      "allHours": "Weekly hours",
+      "directions": "Directions",
+      "call": "Call the branch",
+      "whatsapp": "Branch WhatsApp",
+      "highlights": "At this branch"
+    },
+    "delivery": {
+      "eyebrow": "Before you visit",
+      "title": "Nearby delivery, quick pickup.",
+      "body": "Order from any branch, or choose delivery across Riyadh. We prepare the order hot and pack it to arrive as it left the oven.",
+      "items": [
+        {
+          "title": "Delivery in Riyadh",
+          "body": "Available through delivery apps and the branch WhatsApp. The fee and time are confirmed by the branch.",
+          "number": "01"
+        },
+        {
+          "title": "Pickup",
+          "body": "Order ahead on WhatsApp and we will have it ready for the time you choose.",
+          "number": "02"
+        },
+        {
+          "title": "Gathering orders",
+          "body": "Trays of manakish, fatayer and sweets for gatherings, ordered at least 24 hours ahead.",
+          "number": "03"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "title": "Before you order or visit.",
+      "items": [
+        {
+          "question": "Is the menu the same at every branch?",
+          "answer": "Yes, the core menu is the same across the four branches. A seasonal item may differ, and the menu will show that when you order."
+        },
+        {
+          "question": "Can I order ahead?",
+          "answer": "Yes. Send your order to the branch WhatsApp and choose a pickup time. We prepare it ten minutes before you arrive so it stays hot."
+        },
+        {
+          "question": "Are there vegetarian options?",
+          "answer": "More than twenty vegetarian items, including za'atar, cheese, spinach, muhammara and the mezze. They carry a clear vegetarian badge on the menu."
+        },
+        {
+          "question": "Do you take large gathering orders?",
+          "answer": "Yes, for trays of manakish, fatayer and sweets. We ask for 24 hours' notice, and more for gatherings above fifty guests."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "The nearest branch",
+      "title": "Visit us, or order to your door.",
+      "lead": "For any question about the route or your order, message the branch on WhatsApp. We reply within minutes during opening hours.",
+      "primary": "Message us on WhatsApp"
+    }
+  }
+}

@@ -95,6 +95,8 @@ export default defineConfig({
     rollupOptions: { input: inputs }
   },
   server: {
+    port: 8201,
+    strictPort: true,
     headers: {
       'X-Content-Type-Options': 'nosniff',
       'X-Frame-Options': 'DENY',
@@ -103,6 +105,8 @@ export default defineConfig({
     }
   },
   preview: {
+    port: 8201,
+    strictPort: true,
     headers: {
       'X-Content-Type-Options': 'nosniff',
       'X-Frame-Options': 'DENY',

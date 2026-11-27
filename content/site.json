@@ -1,17 +1,19 @@
 {
   "brand": {
     "name": {
-      "ar": "نواة",
-      "en": "Nawa"
+      "ar": "مناقيشو",
+      "en": "Manaqeesho"
     },
     "tagline": {
-      "ar": "استوديو تصميم وتطوير",
-      "en": "Design & build studio"
+      "ar": "فرن الحي، على الأصول",
+      "en": "The neighbourhood oven, done properly"
     },
-    "logoMark": "<svg viewBox=\"0 0 40 40\" aria-hidden=\"true\" focusable=\"false\"><path fill-rule=\"evenodd\" fill=\"currentColor\" d=\"M20 3.5c6.4 5.2 10.5 10.4 10.5 16.6a10.5 10.5 0 1 1-21 0C9.5 13.9 13.6 8.7 20 3.5Zm0 9.2c-3.1 3.1-4.4 5.5-4.4 8.1a4.4 4.4 0 1 0 8.8 0c0-2.6-1.3-5-4.4-8.1Z\"/></svg>",
-    "faviconGlyph": "M20 3.5c6.4 5.2 10.5 10.4 10.5 16.6a10.5 10.5 0 1 1-21 0C9.5 13.9 13.6 8.7 20 3.5Zm0 9.2c-3.1 3.1-4.4 5.5-4.4 8.1a4.4 4.4 0 1 0 8.8 0c0-2.6-1.3-5-4.4-8.1Z"
+    "arabicName": "مناقيشو",
+    "latinName": "Manaqeesho",
+    "logoMark": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 43V22a17 17 0 0 1 34 0v21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M10.5 43V22.6a13.5 13.5 0 0 1 27 0V43Z\" fill=\"#E8EAD9\" opacity=\".55\"/><path d=\"M14 34.5c2.8-6.8 17.2-6.8 20 0-2.8 4.6-17.2 4.6-20 0Z\" fill=\"#D99A2B\" stroke=\"#3F4B2C\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M16.5 34.2c3.8-2.6 11.2-2.6 15 0\" fill=\"none\" stroke=\"#B9771C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"33\" r=\".9\" fill=\"#3F4B2C\"/><circle cx=\"24\" cy=\"31.8\" r=\".9\" fill=\"#3F4B2C\"/><circle cx=\"28\" cy=\"33\" r=\".9\" fill=\"#3F4B2C\"/><path d=\"M35 43c-1.5-4.5-1.2-8.2 1-11.5\" fill=\"none\" stroke=\"#6B7A45\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M36.2 36.2c1.8-.6 3.2.1 4.1 2-1.8.5-3.3-.1-4.1-2Zm-1 3.1c-1.6-.9-3.2-.6-4.5 1 1.6.8 3.2.5 4.5-1Z\" fill=\"#6B7A45\"/></svg>",
+    "faviconGlyph": "M5 45V22a19 19 0 0 1 38 0v23H5Zm7-7h24V22a12 12 0 0 0-24 0v16Z"
   },
-  "baseUrl": "https://example.com",
+  "baseUrl": "https://mnaqeesho.example.com",
   "defaultLocale": "ar",
   "locales": [
     {
@@ -26,26 +28,40 @@
     }
   ],
   "theme": {
-    "ink": "#122028",
-    "brand": "#1e6b5a",
-    "brandSoft": "#dfece7",
-    "accent": "#d3714c",
-    "paper": "#f6f3ec",
-    "surface": "#fffdf8",
-    "muted": "#5f6d68",
-    "line": "#ded9cd"
+    "ink": "#262018",
+    "brand": "#43502F",
+    "brandSoft": "#E8EAD9",
+    "accent": "#D99A2B",
+    "paper": "#F8F0DF",
+    "surface": "#FFFBF2",
+    "muted": "#6E6558",
+    "line": "#DECFB4"
   },
   "assets": {
     "favicon": "auto",
     "ogImage": "auto"
   },
+  "utility": {
+    "openNote": {
+      "ar": "الفرن مفتوح يوميًا · ٦:٠٠ ص – منتصف الليل",
+      "en": "The oven is open daily · 6:00 am – midnight"
+    },
+    "whatsappNote": {
+      "ar": "توصيل وطلب عبر واتساب",
+      "en": "Delivery and ordering on WhatsApp"
+    },
+    "openShort": {
+      "ar": "مفتوح يوميًا · ٦ ص – منتصف الليل",
+      "en": "Open daily · 6 am–12 am"
+    }
+  },
   "header": {
     "cta": {
       "label": {
-        "ar": "ابدأ مشروعك",
-        "en": "Start a project"
+        "ar": "اطلب الآن",
+        "en": "Order now"
       },
-      "path": "/#contact"
+      "path": "/menu/"
     }
   },
   "nav": [
@@ -58,27 +74,27 @@
       }
     },
     {
-      "key": "services",
-      "path": "/#services",
+      "key": "menu",
+      "path": "/menu/",
       "label": {
-        "ar": "الخدمات",
-        "en": "Services"
+        "ar": "القائمة",
+        "en": "Menu"
       }
     },
     {
-      "key": "work",
-      "path": "/#work",
+      "key": "branches",
+      "path": "/branches/",
       "label": {
-        "ar": "الأعمال",
-        "en": "Work"
+        "ar": "الفروع",
+        "en": "Branches"
       }
     },
     {
-      "key": "contact",
-      "path": "/#contact",
+      "key": "about",
+      "path": "/about/",
       "label": {
-        "ar": "تواصل",
-        "en": "Contact"
+        "ar": "عن مناقيشو",
+        "en": "About"
       }
     }
   ],
@@ -88,21 +104,21 @@
     "whatsapp": "966500000000",
     "email": "info@example.com",
     "address": {
-      "ar": "حي النرجس، الرياض",
-      "en": "Al Narjis District, Riyadh"
+      "ar": "حي الياسمين، الرياض",
+      "en": "Al Yasmin District, Riyadh"
     },
     "hours": {
-      "ar": "الأحد – الخميس، ٩ صباحًا – ٦ مساءً",
-      "en": "Sunday – Thursday, 9 am – 6 pm"
+      "ar": "يوميًا، ٦:٠٠ ص – منتصف الليل",
+      "en": "Daily, 6 am – midnight"
     },
-    "mapsUrl": "https://maps.google.com/?q=24.7743,46.7386",
+    "mapsUrl": "https://maps.google.com/?q=24.8300,46.6400",
     "whatsappIntro": {
-      "ar": "مرحبًا نواة، أرغب في مناقشة مشروع جديد.",
-      "en": "Hello Nawa, I would like to discuss a new project."
+      "ar": "مرحبًا مناقيشو، أرغب في الطلب أو الاستفسار.",
+      "en": "Hello Manaqeesho, I would like to order or ask a question."
     },
     "whatsappLabel": {
-      "ar": "تواصل عبر واتساب",
-      "en": "Chat on WhatsApp"
+      "ar": "اطلب عبر واتساب",
+      "en": "Order on WhatsApp"
     },
     "phoneLabel": {
       "ar": "هاتف",
@@ -119,6 +135,82 @@
     "hoursLabel": {
       "ar": "ساعات العمل",
       "en": "Opening hours"
+    },
+    "whatsappName": {
+      "ar": "واتساب",
+      "en": "WhatsApp"
+    }
+  },
+  "currency": {
+    "ar": "ر.س",
+    "en": "SAR"
+  },
+  "days": [
+    {
+      "ar": "الأحد",
+      "en": "Sunday"
+    },
+    {
+      "ar": "الاثنين",
+      "en": "Monday"
+    },
+    {
+      "ar": "الثلاثاء",
+      "en": "Tuesday"
+    },
+    {
+      "ar": "الأربعاء",
+      "en": "Wednesday"
+    },
+    {
+      "ar": "الخميس",
+      "en": "Thursday"
+    },
+    {
+      "ar": "الجمعة",
+      "en": "Friday"
+    },
+    {
+      "ar": "السبت",
+      "en": "Saturday"
+    }
+  ],
+  "status": {
+    "open": {
+      "ar": "مفتوح الآن",
+      "en": "Open now"
+    },
+    "closed": {
+      "ar": "مغلق الآن",
+      "en": "Closed now"
+    },
+    "opensAt": {
+      "ar": "يفتح {time}",
+      "en": "Opens {time}"
+    },
+    "closesAt": {
+      "ar": "يغلق {time}",
+      "en": "Closes {time}"
+    },
+    "today": {
+      "ar": "اليوم",
+      "en": "Today"
+    },
+    "openCount": {
+      "ar": "{n} من الفروع مفتوحة الآن",
+      "en": "{n} branches open now"
+    },
+    "openCountOne": {
+      "ar": "فرع واحد مفتوح الآن",
+      "en": "One branch open now"
+    },
+    "allClosed": {
+      "ar": "كل الفروع مغلقة الآن",
+      "en": "All branches are closed now"
+    },
+    "closedNote": {
+      "ar": "يمكنك إرسال طلبك الآن، وسيُجهَّز مع أول دفعة.",
+      "en": "You can send your order now; it will be prepared with the first batch."
     }
   },
   "social": [
@@ -132,40 +224,202 @@
     },
     {
       "label": {
-        "ar": "دريبل",
-        "en": "Dribbble"
+        "ar": "تيك توك",
+        "en": "TikTok"
       },
-      "url": "https://dribbble.com/",
-      "icon": "dribbble"
+      "url": "https://www.tiktok.com/",
+      "icon": "tiktok"
     },
     {
       "label": {
-        "ar": "لينكدإن",
-        "en": "LinkedIn"
+        "ar": "واتساب",
+        "en": "WhatsApp"
       },
-      "url": "https://www.linkedin.com/",
-      "icon": "linkedin"
+      "url": "https://wa.me/966500000000",
+      "icon": "whatsapp"
     }
   ],
   "form": {
     "endpoint": "",
     "minSeconds": 3
   },
-  "cartKey": "nawa-demo-cart",
-  "cart": {
+  "cartKey": "mnaqeesho-basket-v1",
+  "order": {
+    "title": {
+      "ar": "طلبك",
+      "en": "Your order"
+    },
+    "subtitle": {
+      "ar": "راجع الأصناف، ثم أرسل الطلب عبر واتساب.",
+      "en": "Review the items, then send your order on WhatsApp."
+    },
+    "openLabel": {
+      "ar": "افتح سلة الطلب",
+      "en": "Open the order basket"
+    },
+    "close": {
+      "ar": "إغلاق",
+      "en": "Close"
+    },
+    "empty": {
+      "ar": "سلة الطلب فارغة. اختر صنفًا من القائمة أو من الأكثر طلبًا.",
+      "en": "Your basket is empty. Pick something from the menu or the best sellers."
+    },
+    "emptyCta": {
+      "ar": "تصفّح القائمة",
+      "en": "Browse the menu"
+    },
+    "size": {
+      "ar": "الحجم",
+      "en": "Size"
+    },
+    "qty": {
+      "ar": "الكمية",
+      "en": "Quantity"
+    },
+    "note": {
+      "ar": "ملاحظة",
+      "en": "Note"
+    },
+    "notePlaceholder": {
+      "ar": "مثال: بدون سمسم",
+      "en": "e.g. no sesame"
+    },
+    "remove": {
+      "ar": "أزل الصنف",
+      "en": "Remove item"
+    },
+    "decrease": {
+      "ar": "قلّل الكمية",
+      "en": "Decrease quantity"
+    },
+    "increase": {
+      "ar": "زد الكمية",
+      "en": "Increase quantity"
+    },
+    "branch": {
+      "ar": "الفرع",
+      "en": "Branch"
+    },
+    "branchPlaceholder": {
+      "ar": "اختر الفرع",
+      "en": "Choose a branch"
+    },
+    "mode": {
+      "ar": "طريقة الاستلام",
+      "en": "Fulfilment"
+    },
+    "pickup": {
+      "ar": "استلام من الفرع",
+      "en": "Pickup"
+    },
+    "delivery": {
+      "ar": "توصيل",
+      "en": "Delivery"
+    },
+    "name": {
+      "ar": "الاسم",
+      "en": "Name"
+    },
+    "namePlaceholder": {
+      "ar": "اسمك الكريم",
+      "en": "Your name"
+    },
+    "phone": {
+      "ar": "الجوال",
+      "en": "Mobile"
+    },
+    "phonePlaceholder": {
+      "ar": "+966 50 000 0000",
+      "en": "+966 50 000 0000"
+    },
+    "address": {
+      "ar": "عنوان التوصيل",
+      "en": "Delivery address"
+    },
+    "addressPlaceholder": {
+      "ar": "الحي، وأقرب معلم",
+      "en": "District and nearest landmark"
+    },
+    "subtotal": {
+      "ar": "مجموع الأصناف",
+      "en": "Items subtotal"
+    },
+    "deliveryNote": {
+      "ar": "رسوم التوصيل تُحدَّد مع الفرع عند تأكيد الطلب.",
+      "en": "The delivery fee is confirmed by the branch when the order is placed."
+    },
+    "total": {
+      "ar": "الإجمالي",
+      "en": "Total"
+    },
+    "send": {
+      "ar": "أرسل الطلب عبر واتساب",
+      "en": "Send order on WhatsApp"
+    },
+    "sendNote": {
+      "ar": "سيُفتح واتساب برسالة جاهزة. لا تُخصم أي مبالغ من هذا الموقع.",
+      "en": "WhatsApp opens with a prepared message. No payment is taken on this site."
+    },
+    "successTitle": {
+      "ar": "طلبك جاهز للإرسال.",
+      "en": "Your order is ready to send."
+    },
+    "successBody": {
+      "ar": "أكمل المحادثة في واتساب لتأكيد الفرع ووقت الاستلام.",
+      "en": "Finish the conversation on WhatsApp to confirm the branch and pickup time."
+    },
+    "fallback": {
+      "ar": "فتح واتساب",
+      "en": "Open WhatsApp"
+    },
+    "required": {
+      "ar": "هذا الحقل مطلوب.",
+      "en": "This field is required."
+    },
+    "phoneError": {
+      "ar": "أدخل رقم جوال صحيحًا.",
+      "en": "Enter a valid mobile number."
+    },
+    "clear": {
+      "ar": "أفرغ السلة",
+      "en": "Empty basket"
+    },
     "added": {
-      "ar": "أُضيف إلى السلة",
-      "en": "Added to the cart"
+      "ar": "أُضيف إلى طلبك",
+      "en": "Added to your order"
     },
     "removed": {
-      "ar": "أُزيل من السلة",
-      "en": "Removed from the cart"
-    }
+      "ar": "أُزيل من طلبك",
+      "en": "Removed from your order"
+    },
+    "count": {
+      "ar": "{n} في السلة",
+      "en": "{n} in basket"
+    },
+    "emptyCount": {
+      "ar": "السلة",
+      "en": "Basket"
+    },
+    "orderLabelAlt": {
+      "ar": "طلب جديد",
+      "en": "New order"
+    },
+    "lineNote": {
+      "ar": "ملاحظة",
+      "en": "Note"
+    },
+    "freeNote": {
+      "ar": "الأسعار تشمل ضريبة القيمة المضافة.",
+      "en": "Prices include VAT."
+    },
+    "orderAr": "طلب جديد من موقع مناقيشو",
+    "orderEn": "New order from the Manaqeesho website"
   },
   "seo": {
     "ogImageAlt": {
-      "ar": "تكوين تجريدي بألوان هوية نواة",
-      "en": "An abstract composition in the Nawa brand palette"
+      "ar": "قوس فرن مناقيشو بلون الزيتون مع شمس زعفرانية",
+      "en": "A Manaqeesho oven arch in olive with a saffron sun"
     }
   },
   "a11y": {
@@ -201,35 +455,13 @@
       "ar": "استكشف",
       "en": "Explore"
     },
+    "footerBranches": {
+      "ar": "فروعنا",
+      "en": "Our branches"
+    },
     "footerContact": {
       "ar": "تواصل",
       "en": "Contact"
-    },
-    "lightbox": {
-      "label": {
-        "ar": "عارض الصور",
-        "en": "Image viewer"
-      },
-      "close": {
-        "ar": "أغلق العارض",
-        "en": "Close viewer"
-      },
-      "prev": {
-        "ar": "الصورة السابقة",
-        "en": "Previous image"
-      },
-      "next": {
-        "ar": "الصورة التالية",
-        "en": "Next image"
-      },
-      "counter": {
-        "ar": "{current} من {total}",
-        "en": "{current} of {total}"
-      }
-    },
-    "dialogClose": {
-      "ar": "أغلق النافذة",
-      "en": "Close dialog"
     },
     "honeypot": {
       "ar": "الموقع الإلكتروني",
@@ -238,12 +470,12 @@
   },
   "footer": {
     "blurb": {
-      "ar": "استوديو مستقل للتصميم والتطوير. نعمل مع العلامات الطموحة على بناء حضور رقمي هادئ وواضح.",
-      "en": "An independent design and build studio. We help ambitious brands create a calm, clear digital presence."
+      "ar": "فرن حجري يخبز المناقيش والفطائر والحلويات الشرقية كل يوم. عجينة ليلية، زعتر يُخلط صباحًا، وحفاوة على المائدة.",
+      "en": "A stone oven baking manakish, fatayer and oriental sweets every day. An overnight dough, za'atar mixed each morning, and a warm table."
     },
     "copyright": {
-      "ar": "© 2026 نواة. جميع الحقوق محفوظة.",
-      "en": "© 2026 Nawa. All rights reserved."
+      "ar": "© 2026 مناقيشو. جميع الحقوق محفوظة.",
+      "en": "© 2026 Manaqeesho. All rights reserved."
     },
     "creditLabel": {
       "ar": "تصميم وتطوير: فداء محمد",

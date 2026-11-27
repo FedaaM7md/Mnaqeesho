@@ -1,14 +1,15 @@
 {
-  "name": "static-site-starter",
+  "name": "mnaqeesho",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Bilingual static multi-page starter with Vite, Tailwind CSS and a small in-house template pipeline.",
+  "description": "Bilingual static website for Manaqeesho, a stone-oven bakery in Riyadh.",
   "scripts": {
     "dev": "node scripts/build-pages.mjs && vite",
     "build": "node scripts/build-pages.mjs && vite build",
     "preview": "vite preview",
-    "check": "node scripts/build-pages.mjs && node scripts/check.mjs"
+    "check": "node scripts/build-pages.mjs && node scripts/check.mjs",
+    "visuals": "node scripts/make-visuals.mjs"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
