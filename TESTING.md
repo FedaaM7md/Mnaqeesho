@@ -2,7 +2,7 @@
 
 ## Environment
 
-- Date: **27 November 2026**
+- Date: **28 November 2026**
 - Windows 11, Node **24.12.0**, npm **11.6.2**
 - Google Chrome **158.0.8127.88** (headless, real layout and JavaScript)
 - Vite **8.4.0**, Tailwind CSS **4.3.5**
@@ -60,12 +60,12 @@ dist/en/index.html               72.11 kB
 dist/ar/index.html               77.77 kB
 dist/en/menu/index.html         157.70 kB
 dist/ar/menu/index.html         167.71 kB
-dist/assets/style-DYQUIjQ9.css   89.17 kB
+dist/assets/style-CkARHDS8.css   89.09 kB
 dist/assets/main-1q2VDYHB.js     24.21 kB
-✓ built in 680ms
+✓ built in 1.18s
 ```
 
-The runtime bundle is **113.38 kB** of CSS + JS before gzip, under the 150 kB target. The menu HTML is larger because all 45 items are real HTML for SEO; the 45 illustrations are lazy-loaded.
+The runtime bundle is **113.30 kB** of CSS + JS before gzip, under the 150 kB target. The menu HTML is larger because all 45 items are real HTML for SEO; the 45 illustrations are lazy-loaded.
 
 ## Responsive matrix
 

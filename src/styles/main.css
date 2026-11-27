@@ -50,7 +50,6 @@
 
 @theme inline {
   --font-sans: var(--font-body);
-  --font-display: var(--font-display);
   --color-ink: var(--ink);
   --color-olive: var(--olive);
   --color-saffron: var(--saffron);
