@@ -1,0 +1,155 @@
+<section class="branches-hero" aria-labelledby="branches-title" data-branches
+  data-open="{{site.status.open}}"
+  data-closed="{{site.status.closed}}"
+  data-opens-at="{{site.status.opensAt}}"
+  data-closes-at="{{site.status.closesAt}}"
+  data-today="{{site.status.today}}"
+  data-count-template="{{summary.countTemplate}}"
+  data-count-one="{{summary.oneOpen}}"
+  data-all-closed="{{summary.allClosed}}">
+  <div class="branches-hero-arch" aria-hidden="true"></div>
+  <div class="container branches-hero-grid">
+    <div>
+      <p class="eyebrow" data-reveal>{{masthead.eyebrow}}</p>
+      <h1 id="branches-title" class="page-title" data-reveal>{{masthead.title}}</h1>
+      <p class="page-lead" data-reveal>{{masthead.lead}}</p>
+      <p class="page-note" data-reveal>{{masthead.note}}</p>
+    </div>
+
+    <aside class="branch-summary" data-reveal aria-labelledby="branch-summary-title">
+      <p class="branch-summary-label" id="branch-summary-title">{{summary.label}}</p>
+      <p class="branch-summary-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-open-count>{{summary.checking}}</span>
+      </p>
+      <p class="branch-summary-note" data-closed-note hidden>{{summary.closedNote}}</p>
+      <a class="text-link" href="{{site.contacts.whatsappUrl}}" target="_blank" rel="noopener">
+        {{site.contacts.whatsappLabel}}
+        <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg>
+      </a>
+    </aside>
+  </div>
+</section>
+
+<section class="branch-list" aria-labelledby="branch-list-title">
+  <h2 id="branch-list-title" class="sr-only">{{masthead.eyebrow}}</h2>
+  <div class="container">
+    {{#each data.branches.items}}
+    <article class="branch-card" id="branch-{{id}}" data-branch-card data-schedule="{{schedule}}" data-reveal>
+      <div class="branch-map">
+        <img src="{{map}}" alt="{{card.mapAria}}: {{name}}" width="800" height="520" loading="lazy" decoding="async">
+        <span class="branch-map-label">{{name}}</span>
+      </div>
+
+      <div class="branch-info">
+        <div class="branch-top">
+          <span class="branch-index" aria-hidden="true">{{number}}</span>
+          <span class="status-pill" data-branch-status>{{site.status.open}}</span>
+        </div>
+        <h2>{{name}}</h2>
+        <p class="branch-district">{{district}}</p>
+        <p class="branch-copy">{{summary}}</p>
+        <ul class="branch-highlights">
+          {{#each highlights}}
+          <li>{{this}}</li>
+          {{/each}}
+        </ul>
+
+        <p class="branch-today-hours">
+          <span>{{card.today}}</span>
+          <strong data-branch-today></strong>
+        </p>
+
+        <div class="branch-actions">
+          <a class="btn btn-primary btn-sm" href="{{mapsUrl}}" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            {{card.directions}}
+          </a>
+          <a class="btn btn-secondary btn-sm" href="{{phoneUrl}}">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 3.5h2.2l1.4 4-2 1.3a12 12 0 0 0 5.1 5.1l1.3-2 4 1.4v2.2a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 4 6.2a2.5 2.5 0 0 1 2.5-2.7Z"/></svg>
+            {{card.call}}
+          </a>
+          <a class="btn btn-secondary btn-sm" href="{{whatsappUrl}}" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.7c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.3.3-.1.6.4.7 1.3 1.6 2.1 2 .3.1.4 0 .6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.3.1.2.1 1-.3 1.5-.4.5-1 1-1.8 1-.9 0-2.6-.5-4.2-2s-2.1-3.1-2.1-4c0-.8.4-1.6.9-2Z" fill="currentColor" stroke="none"/></svg>
+            {{card.whatsapp}}
+          </a>
+        </div>
+      </div>
+
+      <div class="branch-hours">
+        <h3>{{card.allHours}}</h3>
+        <table class="hours-table">
+          <caption class="sr-only">{{card.allHours}} — {{name}}</caption>
+          <tbody>
+            {{#each hours}}
+            <tr data-day-index="{{@index}}">
+              <th scope="row">{{day}}</th>
+              <td>{{rangeLabel}}</td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </article>
+    {{/each}}
+  </div>
+</section>
+
+<section class="section delivery" aria-labelledby="delivery-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal>{{delivery.eyebrow}}</p>
+        <h2 id="delivery-title" class="section-title" data-reveal>{{delivery.title}}</h2>
+      </div>
+      <p class="section-lead" data-reveal>{{delivery.body}}</p>
+    </div>
+
+    <div class="delivery-grid">
+      {{#each delivery.items}}
+      <article class="delivery-card" data-reveal>
+        <span class="delivery-number" aria-hidden="true">{{number}}</span>
+        <h3>{{title}}</h3>
+        <p>{{body}}</p>
+      </article>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section faq" aria-labelledby="faq-title">
+  <div class="container faq-grid">
+    <div class="faq-intro">
+      <p class="eyebrow" data-reveal>{{faq.eyebrow}}</p>
+      <h2 id="faq-title" class="section-title" data-reveal>{{faq.title}}</h2>
+    </div>
+    <div class="faq-list">
+      {{#each faq.items}}
+      <details class="faq-item" data-reveal{{#if @first}} open{{/if}}>
+        <summary>
+          <span>{{question}}</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+        </summary>
+        <p>{{answer}}</p>
+      </details>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band" aria-labelledby="branches-cta-title">
+  <div class="cta-arch" aria-hidden="true"></div>
+  <div class="container cta-grid">
+    <div>
+      <p class="eyebrow" data-reveal>{{cta.eyebrow}}</p>
+      <h2 id="branches-cta-title" class="section-title" data-reveal>{{cta.title}}</h2>
+      <p class="section-lead" data-reveal>{{cta.lead}}</p>
+    </div>
+    <div class="cta-actions" data-reveal>
+      <a class="btn btn-primary" href="{{site.contacts.whatsappUrl}}" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.7c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.3.3-.1.6.4.7 1.3 1.6 2.1 2 .3.1.4 0 .6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.3.1.2.1 1-.3 1.5-.4.5-1 1-1.8 1-.9 0-2.6-.5-4.2-2s-2.1-3.1-2.1-4c0-.8.4-1.6.9-2Z" fill="currentColor" stroke="none"/></svg>
+        {{cta.primary}}
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,219 @@
+<section class="menu-hero" aria-labelledby="menu-title">
+  <div class="menu-hero-arch" aria-hidden="true"></div>
+  <div class="container menu-hero-grid">
+    <div class="menu-masthead">
+      <p class="eyebrow" data-reveal>{{masthead.eyebrow}}</p>
+      <h1 id="menu-title" class="menu-title" data-reveal>{{masthead.title}}</h1>
+      <p class="menu-lead" data-reveal>{{masthead.lead}}</p>
+      <ul class="menu-chips" data-reveal>
+        {{#each masthead.chips}}
+        <li>{{this}}</li>
+        {{/each}}
+      </ul>
+      <p class="menu-note" data-reveal>{{masthead.note}}</p>
+    </div>
+    <div class="menu-hero-side" aria-hidden="true">
+      <div class="menu-board">
+        <span class="menu-board-title">{{#if isRtl}}قائمة اليوم{{else}}Today's list{{/if}}</span>
+        <div class="menu-board-lines">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <span class="menu-board-stamp">{{data.menu.totalItems}}</span>
+        <span class="menu-board-sub">{{#if isRtl}}صنفًا طازجًا{{else}}fresh items{{/if}}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="menu-sticky" data-menu-sticky>
+  <div class="container">
+    <div class="menu-toolbar">
+      <div class="menu-cats" role="group" aria-label="{{toolbar.categoriesLabel}}">
+        <button class="menu-cat is-active" type="button" data-cat="all" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          {{toolbar.all}}
+        </button>
+        {{#each data.menu.categories}}
+        <button class="menu-cat" type="button" data-cat="{{id}}" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{{{icon}}}</svg>
+          {{name}}
+          <span class="menu-cat-count">{{itemCount}}</span>
+        </button>
+        {{/each}}
+      </div>
+
+      <div class="menu-tools">
+        <label class="search-box">
+          <span class="sr-only">{{toolbar.searchLabel}}</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input type="search" data-menu-search placeholder="{{toolbar.searchPlaceholder}}" autocomplete="off">
+        </label>
+
+        <div class="badge-filter" role="group" aria-label="{{toolbar.filterLabel}}">
+          <button class="badge-chip is-active" type="button" data-badge="all" aria-pressed="true">{{toolbar.all}}</button>
+          <button class="badge-chip" type="button" data-badge="best" aria-pressed="false">{{data.menu.badges.best}}</button>
+          <button class="badge-chip" type="button" data-badge="new" aria-pressed="false">{{data.menu.badges.new}}</button>
+          <button class="badge-chip" type="button" data-badge="spicy" aria-pressed="false">{{data.menu.badges.spicy}}</button>
+          <button class="badge-chip" type="button" data-badge="veg" aria-pressed="false">{{data.menu.badges.veg}}</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-status-row">
+      <p class="menu-status" data-menu-status aria-live="polite">{{data.menu.totalItems}} {{list.countLabel}}</p>
+      <button class="menu-reset" type="button" data-menu-reset hidden>{{toolbar.reset}}</button>
+    </div>
+  </div>
+</div>
+
+<div class="menu-list" data-menu-root data-status-template="{{toolbar.status}}">
+  <div class="container">
+    {{#each data.menu.categories}}
+    <section class="menu-section" id="cat-{{id}}" data-menu-section data-cat="{{id}}">
+      <header class="menu-section-head">
+        <div class="menu-section-heading">
+          <span class="menu-section-index" aria-hidden="true">{{number}}</span>
+          <span class="menu-section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">{{{icon}}}</svg>
+          </span>
+          <h2>{{name}}</h2>
+        </div>
+        <p class="menu-section-note">{{note}}</p>
+        <span class="menu-section-count">{{itemCount}} {{list.countLabel}}</span>
+      </header>
+
+      <div class="menu-items">
+        {{#each items}}
+        <article class="menu-item" data-menu-item data-cat="{{categoryId}}" data-badges="{{badgesAttr}}" data-search-text="{{name}} {{desc}} {{categoryName}}" data-reveal>
+          <div class="menu-item-media">
+            <img src="{{image.src}}" alt="{{image.alt}}" width="{{image.width}}" height="{{image.height}}" loading="lazy" decoding="async">
+            <span class="menu-item-fade" aria-hidden="true"></span>
+          </div>
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>{{name}}</h3>
+              <p class="menu-item-price">
+                {{#if hasSizes}}<span class="price-prefix">{{list.from}}</span> {{/if}}
+                <span data-price-for="{{id}}">{{priceFrom}}</span>
+                <span class="currency">{{@root.site.currency}}</span>
+              </p>
+            </div>
+            <p class="menu-item-desc">{{desc}}</p>
+            <div class="badge-row">
+              {{#each badgeList}}
+              <span class="badge badge-{{code}}">{{label}}</span>
+              {{/each}}
+            </div>
+
+            {{#if sizes}}
+            <div class="size-picker" role="group" aria-label="{{list.sizeLabel}}">
+              {{#each sizes}}
+              <button class="size-chip{{#if @first}} is-selected{{/if}}" type="button" data-size
+                data-size-code="{{code}}" data-price="{{price}}" data-size-label="{{label}}"
+                data-size-label-ar="{{labelAr}}" data-size-label-en="{{labelEn}}"
+                aria-pressed="{{#if @first}}true{{else}}false{{/if}}">
+                {{label}} <span>{{price}}</span>
+              </button>
+              {{/each}}
+            </div>
+            {{/if}}
+
+            <button class="btn btn-order" type="button" data-add-item
+              data-sku="{{id}}"
+              data-name="{{name}}"
+              data-name-ar="{{nameAr}}" data-name-en="{{nameEn}}"
+              data-price="{{defaultPrice}}"
+              data-size-code="{{defaultSizeCode}}" data-size-label="{{defaultSizeLabel}}"
+              data-size-label-ar="{{defaultSizeLabelAr}}" data-size-label-en="{{defaultSizeLabelEn}}"
+              data-size-options="{{sizeOptionsAttr}}"
+              data-image="{{image.src}}"
+              aria-label="{{list.add}}: {{name}}">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+              {{list.add}}
+            </button>
+          </div>
+        </article>
+        {{/each}}
+      </div>
+    </section>
+    {{/each}}
+
+    <div class="menu-empty" data-menu-empty hidden>
+      <span class="menu-empty-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m16 16 4.5 4.5"/></svg>
+      </span>
+      <h2>{{toolbar.emptyTitle}}</h2>
+      <p>{{toolbar.emptyBody}}</p>
+      <button class="btn btn-secondary btn-sm" type="button" data-menu-reset>{{toolbar.reset}}</button>
+    </div>
+  </div>
+</div>
+
+<section class="section menu-notes" aria-labelledby="menu-notes-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal>{{notes.title}}</p>
+        <h2 id="menu-notes-title" class="section-title" data-reveal>{{notes.title}}</h2>
+      </div>
+    </div>
+    <div class="note-grid">
+      <article class="note-card" data-reveal>
+        <span class="note-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg>
+        </span>
+        <p>{{notes.allergen}}</p>
+      </article>
+      <article class="note-card" data-reveal>
+        <span class="note-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 9.5h6.5a2.5 2.5 0 0 1 0 5H9"/></svg>
+        </span>
+        <p>{{notes.vat}}</p>
+      </article>
+      <article class="note-card" data-reveal>
+        <span class="note-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16M6 18V9l6-4 6 4v9M10 18v-5h4v5"/></svg>
+        </span>
+        <p>{{notes.fresh}}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section menu-steps" aria-labelledby="menu-steps-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal>{{steps.eyebrow}}</p>
+        <h2 id="menu-steps-title" class="section-title" data-reveal>{{steps.title}}</h2>
+      </div>
+    </div>
+    <ol class="step-grid">
+      {{#each steps.items}}
+      <li class="step-card" data-reveal>
+        <span class="step-number" aria-hidden="true">{{number}}</span>
+        <h3>{{title}}</h3>
+        <p>{{body}}</p>
+      </li>
+      {{/each}}
+    </ol>
+  </div>
+</section>
+
+<section class="section cta-band" aria-labelledby="menu-cta-title">
+  <div class="cta-arch" aria-hidden="true"></div>
+  <div class="container cta-grid">
+    <div>
+      <p class="eyebrow" data-reveal>{{cta.eyebrow}}</p>
+      <h2 id="menu-cta-title" class="section-title" data-reveal>{{cta.title}}</h2>
+      <p class="section-lead" data-reveal>{{cta.lead}}</p>
+    </div>
+    <div class="cta-actions" data-reveal>
+      <a class="btn btn-primary" href="{{site.contacts.whatsappUrl}}" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.7c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.3.3-.1.6.4.7 1.3 1.6 2.1 2 .3.1.4 0 .6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.3.1.2.1 1-.3 1.5-.4.5-1 1-1.8 1-.9 0-2.6-.5-4.2-2s-2.1-3.1-2.1-4c0-.8.4-1.6.9-2Z" fill="currentColor" stroke="none"/></svg>
+        {{cta.primary}}
+      </a>
+      <a class="btn btn-secondary" href="{{cta.secondary.href}}">{{cta.secondary.label}}</a>
+    </div>
+  </div>
+</section>

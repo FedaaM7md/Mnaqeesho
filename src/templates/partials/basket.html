@@ -1,0 +1,135 @@
+<dialog id="order-basket" class="basket" data-basket aria-labelledby="basket-title"
+  data-wa-number="{{site.contacts.whatsappNumber}}"
+  data-currency="{{site.currency}}"
+  data-label-size="{{site.order.size}}"
+  data-label-qty="{{site.order.qty}}"
+  data-label-note="{{site.order.note}}"
+  data-label-note-placeholder="{{site.order.notePlaceholder}}"
+  data-label-remove="{{site.order.remove}}"
+  data-label-decrease="{{site.order.decrease}}"
+  data-label-increase="{{site.order.increase}}"
+  data-label-total="{{site.order.total}}"
+  data-label-branch="{{site.order.branch}}"
+  data-label-pickup="{{site.order.pickup}}"
+  data-label-delivery="{{site.order.delivery}}"
+  data-label-name="{{site.order.name}}"
+  data-label-phone="{{site.order.phone}}"
+  data-label-address="{{site.order.address}}"
+  data-label-subtotal="{{site.order.subtotal}}"
+  data-label-delivery-note="{{site.order.deliveryNote}}"
+  data-label-line-note="{{site.order.lineNote}}"
+  data-label-order="{{site.order.orderLabelAlt}}"
+  data-label-order-ar="{{site.order.orderAr}}"
+  data-label-order-en="{{site.order.orderEn}}"
+  data-label-mode="{{site.order.mode}}"
+  data-label-free-note="{{site.order.freeNote}}"
+  data-label-added="{{site.order.added}}"
+  data-label-removed="{{site.order.removed}}"
+  data-label-required="{{site.order.required}}"
+  data-label-phone-error="{{site.order.phoneError}}"
+  data-branch-unknown="{{site.order.branch}}">
+  <div class="basket-panel">
+    <header class="basket-head">
+      <div>
+        <p class="eyebrow">{{site.order.emptyCount}}</p>
+        <h2 id="basket-title">{{site.order.title}}</h2>
+        <p class="basket-subtitle">{{site.order.subtitle}}</p>
+      </div>
+      <button class="icon-button" type="button" data-basket-close aria-label="{{site.order.close}}">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+
+    <div class="basket-content" data-basket-content>
+      <div class="basket-lines-col">
+        <div class="basket-empty" data-basket-empty>
+          <span class="basket-empty-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 8.5h15l-1.3 11a2 2 0 0 1-2 1.8H7.8a2 2 0 0 1-2-1.8L4.5 8.5Z"/><path d="M8.5 8.5V7a3.5 3.5 0 0 1 7 0v1.5"/></svg>
+          </span>
+          <p>{{site.order.empty}}</p>
+          <a class="btn btn-secondary btn-sm" href="{{site.header.ctaHref}}" data-basket-close>{{site.order.emptyCta}}</a>
+        </div>
+        <div class="basket-lines" data-basket-lines></div>
+        <button class="basket-clear" type="button" data-basket-clear hidden>{{site.order.clear}}</button>
+      </div>
+
+      <div class="basket-summary" data-basket-summary hidden>
+        <div class="field">
+          <label for="basket-branch">{{site.order.branch}}</label>
+          <select id="basket-branch" name="branch" data-basket-branch required>
+            {{#each data.branches.items}}
+            <option value="{{id}}" data-branch-name="{{name}}"{{#if @first}} selected{{/if}}>{{name}} — {{district}}</option>
+            {{/each}}
+          </select>
+        </div>
+
+        <fieldset class="basket-modes">
+          <legend>{{site.order.mode}}</legend>
+          <label class="mode-card">
+            <input type="radio" name="basket-mode" value="pickup" data-basket-mode checked>
+            <span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10h16v9H4zM3 10l2-5h14l2 5M9 19v-5h6v5"/></svg>
+              {{site.order.pickup}}
+            </span>
+          </label>
+          <label class="mode-card">
+            <input type="radio" name="basket-mode" value="delivery" data-basket-mode>
+            <span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+              {{site.order.delivery}}
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="basket-name">{{site.order.name}} <span aria-hidden="true">*</span></label>
+            <input id="basket-name" type="text" name="basket-name" autocomplete="name" data-basket-name required placeholder="{{site.order.namePlaceholder}}" aria-describedby="basket-name-error">
+            <p class="field-error" id="basket-name-error" data-basket-error="name"></p>
+          </div>
+          <div class="field">
+            <label for="basket-phone">{{site.order.phone}} <span aria-hidden="true">*</span></label>
+            <input id="basket-phone" type="tel" name="basket-phone" autocomplete="tel" inputmode="tel" data-basket-phone required placeholder="{{site.order.phonePlaceholder}}" aria-describedby="basket-phone-error" dir="ltr">
+            <p class="field-error" id="basket-phone-error" data-basket-error="phone"></p>
+          </div>
+        </div>
+
+        <div class="field basket-address" data-basket-address hidden>
+          <label for="basket-address">{{site.order.address}} <span aria-hidden="true">*</span></label>
+          <input id="basket-address" type="text" name="basket-address" autocomplete="street-address" data-basket-address-input placeholder="{{site.order.addressPlaceholder}}" aria-describedby="basket-address-error">
+          <p class="field-error" id="basket-address-error" data-basket-error="address"></p>
+        </div>
+
+        <dl class="basket-totals">
+          <div>
+            <dt>{{site.order.subtotal}}</dt>
+            <dd><span data-basket-subtotal>0</span> <span class="currency">{{site.currency}}</span></dd>
+          </div>
+          <div class="basket-total-row">
+            <dt>{{site.order.total}}</dt>
+            <dd><span data-basket-total>0</span> <span class="currency">{{site.currency}}</span></dd>
+          </div>
+        </dl>
+
+        <p class="basket-note">{{site.order.deliveryNote}} {{site.order.freeNote}}</p>
+        <p class="form-summary" data-basket-error-summary role="alert" hidden></p>
+
+        <button class="btn btn-primary btn-block basket-send" type="button" data-basket-send>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.7c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.3.3-.1.6.4.7 1.3 1.6 2.1 2 .3.1.4 0 .6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.3.1.2.1 1-.3 1.5-.4.5-1 1-1.8 1-.9 0-2.6-.5-4.2-2s-2.1-3.1-2.1-4c0-.8.4-1.6.9-2Z" fill="currentColor" stroke="none"/></svg>
+          {{site.order.send}}
+        </button>
+        <p class="basket-fine">{{site.order.sendNote}}</p>
+      </div>
+    </div>
+
+    <div class="basket-success" data-basket-success hidden tabindex="-1">
+      <span class="success-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+      </span>
+      <h2>{{site.order.successTitle}}</h2>
+      <p>{{site.order.successBody}}</p>
+      <a class="btn btn-primary" data-basket-fallback href="{{site.contacts.whatsappUrl}}" target="_blank" rel="noopener">{{site.order.fallback}}</a>
+      <button class="btn btn-secondary" type="button" data-basket-close>{{site.order.close}}</button>
+    </div>
+  </div>
+</dialog>

@@ -3,7 +3,7 @@
 <head>
 {{> head}}
 </head>
-<body class="site-body{{#if bodyClass}} {{bodyClass}}{{/if}}" data-page-key="{{page.key}}" data-cart-key="{{site.cartKey}}" data-cart-added="{{site.cart.added}}" data-cart-removed="{{site.cart.removed}}">
+<body class="site-body{{#if bodyClass}} {{bodyClass}}{{/if}}" data-page-key="{{page.key}}" data-basket-key="{{site.cartKey}}" data-currency="{{site.currency}}" data-basket-added="{{site.order.added}}" data-basket-removed="{{site.order.removed}}">
   <a class="skip-link" href="#main">{{site.a11y.skip}}</a>
   {{> header}}
   <main id="main" tabindex="-1">
@@ -11,7 +11,7 @@
   </main>
   {{> footer}}
   {{> whatsapp}}
-  {{> lightbox}}
+  {{> basket}}
   <div class="toast-region" data-toast-region role="status" aria-live="polite" aria-atomic="false"></div>
   <script type="module" src="/src/js/main.js"></script>
 </body>
